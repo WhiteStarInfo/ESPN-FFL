@@ -1,0 +1,19 @@
+# Credentials: never commit real ESPN cookies
+.env
+*.env
+.env.*
+!.env.example
+
+# League data outputs (private league data and manager first names)
+*.xlsx
+*.csv
+*.docx
+exports/
+espn_api_schema_snapshot.json
+
+# Temp and Python artifacts
+*.tmp
+*.tmp.xlsx
+__pycache__/
+*.pyc
+.venv/

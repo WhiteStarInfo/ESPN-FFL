@@ -1,0 +1,3629 @@
+{
+  "availability": {
+    "league_settings": true,
+    "members": true,
+    "roster_settings": true,
+    "schedule": true,
+    "schedule_settings": true,
+    "status": true,
+    "team_rosters": true,
+    "teams": true
+  },
+  "captured_at_utc": "2026-10-31T20:29:21.641528+00:00",
+  "endpoint": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/{leagueId}",
+  "note": "Values are intentionally omitted; this file records shape and availability only.",
+  "requested_views": [
+    "mSettings",
+    "mTeam",
+    "mRoster",
+    "mSchedule",
+    "mMatchupScore",
+    "mBoxscore"
+  ],
+  "root_keys": [
+    "draftDetail",
+    "gameId",
+    "id",
+    "members",
+    "schedule",
+    "scoringPeriodId",
+    "seasonId",
+    "segmentId",
+    "settings",
+    "status",
+    "teams"
+  ],
+  "schema_paths_and_types": {
+    "$": [
+      "dict"
+    ],
+    "$.draftDetail": [
+      "dict"
+    ],
+    "$.draftDetail.drafted": [
+      "bool"
+    ],
+    "$.draftDetail.inProgress": [
+      "bool"
+    ],
+    "$.gameId": [
+      "int"
+    ],
+    "$.id": [
+      "int"
+    ],
+    "$.members": [
+      "list"
+    ],
+    "$.members[]": [
+      "dict"
+    ],
+    "$.members[].displayName": [
+      "str"
+    ],
+    "$.members[].firstName": [
+      "str"
+    ],
+    "$.members[].id": [
+      "str"
+    ],
+    "$.members[].lastName": [
+      "str"
+    ],
+    "$.members[].notificationSettings": [
+      "list"
+    ],
+    "$.members[].notificationSettings[]": [
+      "dict"
+    ],
+    "$.members[].notificationSettings[].enabled": [
+      "bool"
+    ],
+    "$.members[].notificationSettings[].forId": [
+      "int"
+    ],
+    "$.members[].notificationSettings[].id": [
+      "str"
+    ],
+    "$.members[].notificationSettings[].type": [
+      "str"
+    ],
+    "$.schedule": [
+      "list"
+    ],
+    "$.schedule[]": [
+      "dict"
+    ],
+    "$.schedule[].away": [
+      "dict"
+    ],
+    "$.schedule[].away.adjustment": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.losses": [
+      "int"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.101": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.101.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.101.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.101.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.101.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.102": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.102.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.102.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.102.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.102.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.103": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.103.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.103.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.103.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.103.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.104": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.104.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.104.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.104.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.104.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.116": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.116.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.116.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.116.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.116.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.118": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.118.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.118.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.118.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.118.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.125": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.125.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.125.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.125.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.125.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.16": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.16.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.16.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.16.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.16.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.17": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.17.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.17.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.17.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.17.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.18": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.18.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.18.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.18.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.18.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.19": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.19.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.19.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.19.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.19.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.20": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.20.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.20.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.20.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.20.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.206": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.206.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.206.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.206.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.206.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.209": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.209.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.209.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.209.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.209.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.24": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.24.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.24.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.24.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.24.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.25": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.25.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.25.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.25.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.25.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.26": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.26.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.26.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.26.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.26.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.37": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.37.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.37.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.37.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.37.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.38": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.38.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.38.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.38.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.38.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.4": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.4.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.4.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.4.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.4.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.43": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.43.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.43.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.43.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.43.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.44": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.44.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.44.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.44.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.44.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.48": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.48.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.48.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.48.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.48.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.53": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.53.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.53.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.53.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.53.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.56": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.56.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.56.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.56.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.56.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.57": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.57.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.57.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.57.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.57.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.6": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.6.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.6.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.6.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.6.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.63": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.63.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.63.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.63.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.63.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.72": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.72.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.72.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.72.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.72.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.89": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.89.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.89.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.89.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.89.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.90": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.90.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.90.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.90.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.90.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.91": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.91.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.91.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.91.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.91.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.93": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.93.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.93.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.93.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.93.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.95": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.95.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.95.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.95.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.95.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.96": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.96.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.96.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.96.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.96.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.97": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.97.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.97.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.97.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.97.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.98": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.98.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.98.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.98.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.98.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.99": [
+      "dict"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.99.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.99.rank": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.99.result": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.scoreByStat.99.score": [
+      "float"
+    ],
+    "$.schedule[].away.cumulativeScore.statBySlot": [
+      "NoneType"
+    ],
+    "$.schedule[].away.cumulativeScore.ties": [
+      "int"
+    ],
+    "$.schedule[].away.cumulativeScore.wins": [
+      "int"
+    ],
+    "$.schedule[].away.eliminationMatchupPeriod": [
+      "int"
+    ],
+    "$.schedule[].away.pointsByScoringPeriod": [
+      "dict"
+    ],
+    "$.schedule[].away.pointsByScoringPeriod.1": [
+      "float"
+    ],
+    "$.schedule[].away.pointsByScoringPeriod.2": [
+      "float"
+    ],
+    "$.schedule[].away.pointsByScoringPeriod.3": [
+      "float"
+    ],
+    "$.schedule[].away.pointsByScoringPeriod.4": [
+      "float"
+    ],
+    "$.schedule[].away.pointsByScoringPeriod.5": [
+      "float"
+    ],
+    "$.schedule[].away.teamId": [
+      "int"
+    ],
+    "$.schedule[].away.tiebreak": [
+      "float"
+    ],
+    "$.schedule[].away.totalPoints": [
+      "float"
+    ],
+    "$.schedule[].home": [
+      "dict"
+    ],
+    "$.schedule[].home.adjustment": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.losses": [
+      "int"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.101": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.101.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.101.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.101.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.101.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.102": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.102.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.102.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.102.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.102.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.103": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.103.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.103.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.103.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.103.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.104": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.104.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.104.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.104.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.104.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.116": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.116.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.116.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.116.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.116.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.118": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.118.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.118.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.118.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.118.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.125": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.125.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.125.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.125.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.125.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.16": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.16.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.16.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.16.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.16.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.17": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.17.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.17.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.17.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.17.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.18": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.18.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.18.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.18.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.18.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.19": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.19.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.19.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.19.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.19.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.20": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.20.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.20.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.20.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.20.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.206": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.206.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.206.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.206.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.206.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.209": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.209.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.209.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.209.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.209.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.24": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.24.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.24.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.24.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.24.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.25": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.25.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.25.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.25.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.25.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.26": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.26.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.26.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.26.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.26.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.37": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.37.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.37.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.37.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.37.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.38": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.38.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.38.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.38.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.38.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.4": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.4.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.4.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.4.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.4.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.43": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.43.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.43.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.43.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.43.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.44": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.44.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.44.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.44.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.44.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.48": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.48.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.48.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.48.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.48.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.53": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.53.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.53.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.53.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.53.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.56": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.56.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.56.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.56.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.56.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.57": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.57.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.57.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.57.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.57.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.6": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.6.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.6.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.6.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.6.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.63": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.63.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.63.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.63.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.63.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.72": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.72.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.72.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.72.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.72.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.89": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.89.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.89.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.89.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.89.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.90": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.90.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.90.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.90.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.90.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.91": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.91.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.91.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.91.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.91.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.93": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.93.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.93.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.93.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.93.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.95": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.95.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.95.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.95.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.95.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.96": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.96.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.96.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.96.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.96.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.97": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.97.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.97.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.97.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.97.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.98": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.98.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.98.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.98.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.98.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.99": [
+      "dict"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.99.ineligible": [
+      "bool"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.99.rank": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.99.result": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.scoreByStat.99.score": [
+      "float"
+    ],
+    "$.schedule[].home.cumulativeScore.statBySlot": [
+      "NoneType"
+    ],
+    "$.schedule[].home.cumulativeScore.ties": [
+      "int"
+    ],
+    "$.schedule[].home.cumulativeScore.wins": [
+      "int"
+    ],
+    "$.schedule[].home.eliminationMatchupPeriod": [
+      "int"
+    ],
+    "$.schedule[].home.pointsByScoringPeriod": [
+      "dict"
+    ],
+    "$.schedule[].home.pointsByScoringPeriod.1": [
+      "float"
+    ],
+    "$.schedule[].home.pointsByScoringPeriod.2": [
+      "float"
+    ],
+    "$.schedule[].home.pointsByScoringPeriod.3": [
+      "float"
+    ],
+    "$.schedule[].home.pointsByScoringPeriod.4": [
+      "float"
+    ],
+    "$.schedule[].home.pointsByScoringPeriod.5": [
+      "float"
+    ],
+    "$.schedule[].home.teamId": [
+      "int"
+    ],
+    "$.schedule[].home.tiebreak": [
+      "float"
+    ],
+    "$.schedule[].home.totalPoints": [
+      "float"
+    ],
+    "$.schedule[].id": [
+      "int"
+    ],
+    "$.schedule[].matchupPeriodId": [
+      "int"
+    ],
+    "$.schedule[].playoffTierType": [
+      "str"
+    ],
+    "$.schedule[].winner": [
+      "str"
+    ],
+    "$.scoringPeriodId": [
+      "int"
+    ],
+    "$.seasonId": [
+      "int"
+    ],
+    "$.segmentId": [
+      "int"
+    ],
+    "$.settings": [
+      "dict"
+    ],
+    "$.settings.acquisitionSettings": [
+      "dict"
+    ],
+    "$.settings.acquisitionSettings.acquisitionBudget": [
+      "int"
+    ],
+    "$.settings.acquisitionSettings.acquisitionLimit": [
+      "int"
+    ],
+    "$.settings.acquisitionSettings.acquisitionType": [
+      "str"
+    ],
+    "$.settings.acquisitionSettings.finalPlaceTransactionEligible": [
+      "int"
+    ],
+    "$.settings.acquisitionSettings.isUsingAcquisitionBudget": [
+      "bool"
+    ],
+    "$.settings.acquisitionSettings.matchupAcquisitionLimit": [
+      "float"
+    ],
+    "$.settings.acquisitionSettings.matchupLimitPerScoringPeriod": [
+      "bool"
+    ],
+    "$.settings.acquisitionSettings.minimumBid": [
+      "int"
+    ],
+    "$.settings.acquisitionSettings.transactionLockingEnabled": [
+      "bool"
+    ],
+    "$.settings.acquisitionSettings.waiverHours": [
+      "int"
+    ],
+    "$.settings.acquisitionSettings.waiverOrderReset": [
+      "bool"
+    ],
+    "$.settings.acquisitionSettings.waiverProcessDays": [
+      "list"
+    ],
+    "$.settings.acquisitionSettings.waiverProcessDays[]": [
+      "str"
+    ],
+    "$.settings.acquisitionSettings.waiverProcessHour": [
+      "int"
+    ],
+    "$.settings.draftSettings": [
+      "dict"
+    ],
+    "$.settings.draftSettings.auctionBudget": [
+      "int"
+    ],
+    "$.settings.draftSettings.availableDate": [
+      "int"
+    ],
+    "$.settings.draftSettings.date": [
+      "int"
+    ],
+    "$.settings.draftSettings.isTradingEnabled": [
+      "bool"
+    ],
+    "$.settings.draftSettings.keeperCount": [
+      "int"
+    ],
+    "$.settings.draftSettings.keeperCountFuture": [
+      "int"
+    ],
+    "$.settings.draftSettings.keeperOrderType": [
+      "str"
+    ],
+    "$.settings.draftSettings.leagueSubType": [
+      "str"
+    ],
+    "$.settings.draftSettings.orderType": [
+      "str"
+    ],
+    "$.settings.draftSettings.pickOrder": [
+      "list"
+    ],
+    "$.settings.draftSettings.pickOrder[]": [
+      "int"
+    ],
+    "$.settings.draftSettings.timePerSelection": [
+      "int"
+    ],
+    "$.settings.draftSettings.type": [
+      "str"
+    ],
+    "$.settings.financeSettings": [
+      "dict"
+    ],
+    "$.settings.financeSettings.entryFee": [
+      "float"
+    ],
+    "$.settings.financeSettings.miscFee": [
+      "float"
+    ],
+    "$.settings.financeSettings.perLoss": [
+      "float"
+    ],
+    "$.settings.financeSettings.perTrade": [
+      "float"
+    ],
+    "$.settings.financeSettings.playerAcquisition": [
+      "float"
+    ],
+    "$.settings.financeSettings.playerDrop": [
+      "float"
+    ],
+    "$.settings.financeSettings.playerMoveToActive": [
+      "float"
+    ],
+    "$.settings.financeSettings.playerMoveToIR": [
+      "float"
+    ],
+    "$.settings.isAutoReactivate": [
+      "bool"
+    ],
+    "$.settings.isCustomizable": [
+      "bool"
+    ],
+    "$.settings.isPublic": [
+      "bool"
+    ],
+    "$.settings.name": [
+      "str"
+    ],
+    "$.settings.restrictionType": [
+      "str"
+    ],
+    "$.settings.rosterSettings": [
+      "dict"
+    ],
+    "$.settings.rosterSettings.autoPilotTypeSupported": [
+      "str"
+    ],
+    "$.settings.rosterSettings.isBenchUnlimited": [
+      "bool"
+    ],
+    "$.settings.rosterSettings.isUsingUndroppableList": [
+      "bool"
+    ],
+    "$.settings.rosterSettings.lineupLocktimeType": [
+      "str"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts": [
+      "dict"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.0": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.1": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.10": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.11": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.12": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.13": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.14": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.15": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.16": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.17": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.18": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.19": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.2": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.20": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.21": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.22": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.23": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.24": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.3": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.4": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.5": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.6": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.7": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.8": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotCounts.9": [
+      "int"
+    ],
+    "$.settings.rosterSettings.lineupSlotStatLimits": [
+      "dict"
+    ],
+    "$.settings.rosterSettings.moveLimit": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits": [
+      "dict"
+    ],
+    "$.settings.rosterSettings.positionLimits.0": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.1": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.10": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.11": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.12": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.13": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.14": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.15": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.16": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.17": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.2": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.3": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.4": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.5": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.6": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.7": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.8": [
+      "int"
+    ],
+    "$.settings.rosterSettings.positionLimits.9": [
+      "int"
+    ],
+    "$.settings.rosterSettings.rosterLocktimeType": [
+      "str"
+    ],
+    "$.settings.rosterSettings.universeIds": [
+      "list"
+    ],
+    "$.settings.rosterSettings.universeIds[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings": [
+      "dict"
+    ],
+    "$.settings.scheduleSettings.consolationLadderDisabled": [
+      "bool"
+    ],
+    "$.settings.scheduleSettings.divisions": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.divisions[]": [
+      "dict"
+    ],
+    "$.settings.scheduleSettings.divisions[].id": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.divisions[].name": [
+      "str"
+    ],
+    "$.settings.scheduleSettings.divisions[].size": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriodCount": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriodLength": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods": [
+      "dict"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.1": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.10": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.10[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.11": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.11[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.12": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.12[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.13": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.13[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.14": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.14[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.15": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.15[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.16": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.16[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.1[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.2": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.2[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.3": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.3[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.4": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.4[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.5": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.5[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.6": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.6[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.7": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.7[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.8": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.8[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.9": [
+      "list"
+    ],
+    "$.settings.scheduleSettings.matchupPeriods.9[]": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.periodTypeId": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.playoffMatchupPeriodLength": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.playoffMatchupPeriodLengthByRound": [
+      "dict"
+    ],
+    "$.settings.scheduleSettings.playoffReseed": [
+      "bool"
+    ],
+    "$.settings.scheduleSettings.playoffSeedingRule": [
+      "str"
+    ],
+    "$.settings.scheduleSettings.playoffSeedingRuleBy": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.playoffTeamCount": [
+      "int"
+    ],
+    "$.settings.scheduleSettings.variablePlayoffMatchupPeriodLength": [
+      "bool"
+    ],
+    "$.settings.scoringSettings": [
+      "dict"
+    ],
+    "$.settings.scoringSettings.allowOutOfPositionScoring": [
+      "bool"
+    ],
+    "$.settings.scoringSettings.homeTeamBonus": [
+      "int"
+    ],
+    "$.settings.scoringSettings.matchupTieRule": [
+      "str"
+    ],
+    "$.settings.scoringSettings.matchupTieRuleBy": [
+      "int"
+    ],
+    "$.settings.scoringSettings.playerRankType": [
+      "str"
+    ],
+    "$.settings.scoringSettings.playoffHomeTeamBonus": [
+      "int"
+    ],
+    "$.settings.scoringSettings.playoffMatchupTieRule": [
+      "str"
+    ],
+    "$.settings.scoringSettings.playoffMatchupTieRuleBy": [
+      "int"
+    ],
+    "$.settings.scoringSettings.scoringItems": [
+      "list"
+    ],
+    "$.settings.scoringSettings.scoringItems[]": [
+      "dict"
+    ],
+    "$.settings.scoringSettings.scoringItems[].isReverseItem": [
+      "bool"
+    ],
+    "$.settings.scoringSettings.scoringItems[].leagueRanking": [
+      "float"
+    ],
+    "$.settings.scoringSettings.scoringItems[].leagueTotal": [
+      "float"
+    ],
+    "$.settings.scoringSettings.scoringItems[].points": [
+      "float"
+    ],
+    "$.settings.scoringSettings.scoringItems[].pointsOverrides": [
+      "dict"
+    ],
+    "$.settings.scoringSettings.scoringItems[].pointsOverrides.16": [
+      "float"
+    ],
+    "$.settings.scoringSettings.scoringItems[].statId": [
+      "int"
+    ],
+    "$.settings.scoringSettings.scoringType": [
+      "str"
+    ],
+    "$.settings.size": [
+      "int"
+    ],
+    "$.settings.tradeSettings": [
+      "dict"
+    ],
+    "$.settings.tradeSettings.allowOutOfUniverse": [
+      "bool"
+    ],
+    "$.settings.tradeSettings.deadlineDate": [
+      "int"
+    ],
+    "$.settings.tradeSettings.max": [
+      "int"
+    ],
+    "$.settings.tradeSettings.revisionHours": [
+      "int"
+    ],
+    "$.settings.tradeSettings.vetoVotesRequired": [
+      "int"
+    ],
+    "$.status": [
+      "dict"
+    ],
+    "$.status.activatedDate": [
+      "int"
+    ],
+    "$.status.createdAsLeagueType": [
+      "int"
+    ],
+    "$.status.currentLeagueType": [
+      "int"
+    ],
+    "$.status.currentMatchupPeriod": [
+      "int"
+    ],
+    "$.status.finalScoringPeriod": [
+      "int"
+    ],
+    "$.status.firstScoringPeriod": [
+      "int"
+    ],
+    "$.status.isActive": [
+      "bool"
+    ],
+    "$.status.isExpired": [
+      "bool"
+    ],
+    "$.status.isFull": [
+      "bool"
+    ],
+    "$.status.isPlayoffMatchupEdited": [
+      "bool"
+    ],
+    "$.status.isToBeDeleted": [
+      "bool"
+    ],
+    "$.status.isViewable": [
+      "bool"
+    ],
+    "$.status.isWaiverOrderEdited": [
+      "bool"
+    ],
+    "$.status.latestScoringPeriod": [
+      "int"
+    ],
+    "$.status.previousSeasons": [
+      "list"
+    ],
+    "$.status.previousSeasons[]": [
+      "int"
+    ],
+    "$.status.standingsUpdateDate": [
+      "int"
+    ],
+    "$.status.teamsJoined": [
+      "int"
+    ],
+    "$.status.transactionScoringPeriod": [
+      "int"
+    ],
+    "$.status.waiverLastExecutionDate": [
+      "int"
+    ],
+    "$.status.waiverProcessStatus": [
+      "dict"
+    ],
+    "$.status.waiverProcessStatus.2026-09-10T07:24:38.244+00:00": [
+      "int"
+    ],
+    "$.status.waiverProcessStatus.2026-09-16T07:22:33.490+00:00": [
+      "int"
+    ],
+    "$.status.waiverProcessStatus.2026-09-23T07:26:51.123+00:00": [
+      "int"
+    ],
+    "$.status.waiverProcessStatus.2026-09-30T07:19:19.359+00:00": [
+      "int"
+    ],
+    "$.status.waiverProcessStatus.2026-10-02T07:10:30.440+00:00": [
+      "int"
+    ],
+    "$.status.waiverProcessStatus.2026-10-07T07:33:27.793+00:00": [
+      "int"
+    ],
+    "$.status.waiverProcessStatus.2026-10-14T07:38:13.631+00:00": [
+      "int"
+    ],
+    "$.status.waiverProcessStatus.2026-10-16T07:05:59.790+00:00": [
+      "int"
+    ],
+    "$.status.waiverProcessStatus.2026-10-21T08:07:34.781+00:00": [
+      "int"
+    ],
+    "$.status.waiverProcessStatus.2026-10-24T07:03:45.198+00:00": [
+      "int"
+    ],
+    "$.status.waiverProcessStatus.2026-10-25T07:17:02.668+00:00": [
+      "int"
+    ],
+    "$.status.waiverProcessStatus.2026-10-28T08:10:54.498+00:00": [
+      "int"
+    ],
+    "$.status.waiverProcessStatus.2026-10-29T07:05:39.005+00:00": [
+      "int"
+    ],
+    "$.teams": [
+      "list"
+    ],
+    "$.teams[]": [
+      "dict"
+    ],
+    "$.teams[].abbrev": [
+      "str"
+    ],
+    "$.teams[].currentProjectedRank": [
+      "int"
+    ],
+    "$.teams[].divisionId": [
+      "int"
+    ],
+    "$.teams[].draftDayProjectedRank": [
+      "int"
+    ],
+    "$.teams[].draftStrategy": [
+      "dict"
+    ],
+    "$.teams[].draftStrategy.futureKeeperPlayerIds": [
+      "list"
+    ],
+    "$.teams[].draftStrategy.keeperPlayerIds": [
+      "list"
+    ],
+    "$.teams[].eliminated": [
+      "bool"
+    ],
+    "$.teams[].eliminationMatchupPeriod": [
+      "int"
+    ],
+    "$.teams[].id": [
+      "int"
+    ],
+    "$.teams[].isActive": [
+      "bool"
+    ],
+    "$.teams[].isTransactionLocked": [
+      "bool"
+    ],
+    "$.teams[].logo": [
+      "str"
+    ],
+    "$.teams[].logoType": [
+      "str"
+    ],
+    "$.teams[].name": [
+      "str"
+    ],
+    "$.teams[].owners": [
+      "list"
+    ],
+    "$.teams[].owners[]": [
+      "str"
+    ],
+    "$.teams[].playoffSeed": [
+      "int"
+    ],
+    "$.teams[].points": [
+      "float"
+    ],
+    "$.teams[].pointsAdjusted": [
+      "float"
+    ],
+    "$.teams[].pointsDelta": [
+      "float"
+    ],
+    "$.teams[].primaryOwner": [
+      "str"
+    ],
+    "$.teams[].rankCalculatedFinal": [
+      "int"
+    ],
+    "$.teams[].rankFinal": [
+      "int"
+    ],
+    "$.teams[].record": [
+      "dict"
+    ],
+    "$.teams[].record.away": [
+      "dict"
+    ],
+    "$.teams[].record.away.gamesBack": [
+      "float"
+    ],
+    "$.teams[].record.away.losses": [
+      "int"
+    ],
+    "$.teams[].record.away.percentage": [
+      "float"
+    ],
+    "$.teams[].record.away.pointsAgainst": [
+      "float"
+    ],
+    "$.teams[].record.away.pointsFor": [
+      "float"
+    ],
+    "$.teams[].record.away.streakLength": [
+      "int"
+    ],
+    "$.teams[].record.away.streakType": [
+      "str"
+    ],
+    "$.teams[].record.away.ties": [
+      "int"
+    ],
+    "$.teams[].record.away.wins": [
+      "int"
+    ],
+    "$.teams[].record.division": [
+      "dict"
+    ],
+    "$.teams[].record.division.gamesBack": [
+      "float"
+    ],
+    "$.teams[].record.division.losses": [
+      "int"
+    ],
+    "$.teams[].record.division.percentage": [
+      "float"
+    ],
+    "$.teams[].record.division.pointsAgainst": [
+      "float"
+    ],
+    "$.teams[].record.division.pointsFor": [
+      "float"
+    ],
+    "$.teams[].record.division.streakLength": [
+      "int"
+    ],
+    "$.teams[].record.division.streakType": [
+      "str"
+    ],
+    "$.teams[].record.division.ties": [
+      "int"
+    ],
+    "$.teams[].record.division.wins": [
+      "int"
+    ],
+    "$.teams[].record.home": [
+      "dict"
+    ],
+    "$.teams[].record.home.gamesBack": [
+      "float"
+    ],
+    "$.teams[].record.home.losses": [
+      "int"
+    ],
+    "$.teams[].record.home.percentage": [
+      "float"
+    ],
+    "$.teams[].record.home.pointsAgainst": [
+      "float"
+    ],
+    "$.teams[].record.home.pointsFor": [
+      "float"
+    ],
+    "$.teams[].record.home.streakLength": [
+      "int"
+    ],
+    "$.teams[].record.home.streakType": [
+      "str"
+    ],
+    "$.teams[].record.home.ties": [
+      "int"
+    ],
+    "$.teams[].record.home.wins": [
+      "int"
+    ],
+    "$.teams[].record.overall": [
+      "dict"
+    ],
+    "$.teams[].record.overall.gamesBack": [
+      "float"
+    ],
+    "$.teams[].record.overall.losses": [
+      "int"
+    ],
+    "$.teams[].record.overall.percentage": [
+      "float"
+    ],
+    "$.teams[].record.overall.pointsAgainst": [
+      "float"
+    ],
+    "$.teams[].record.overall.pointsFor": [
+      "float"
+    ],
+    "$.teams[].record.overall.streakLength": [
+      "int"
+    ],
+    "$.teams[].record.overall.streakType": [
+      "str"
+    ],
+    "$.teams[].record.overall.ties": [
+      "int"
+    ],
+    "$.teams[].record.overall.wins": [
+      "int"
+    ],
+    "$.teams[].roster": [
+      "dict"
+    ],
+    "$.teams[].roster.appliedStatTotal": [
+      "float"
+    ],
+    "$.teams[].roster.entries": [
+      "list"
+    ],
+    "$.teams[].roster.entries[]": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].acquisitionDate": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].acquisitionType": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].injuryStatus": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].lineupSlotId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].pendingTransactionIds": [
+      "NoneType"
+    ],
+    "$.teams[].roster.entries[].playerId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.appliedStatTotal": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.id": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.keeperValue": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.keeperValueFuture": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.lineupLocked": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.onTeamId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.active": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.defaultPositionId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.auctionValue": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.published": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.rank": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.rankSourceId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.rankType": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.slotId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.auctionValue": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.published": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.rank": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.rankSourceId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.rankType": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.slotId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.auctionValue": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.published": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.rank": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.rankSourceId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.rankType": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.slotId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.auctionValue": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.published": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.rank": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.rankSourceId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.rankType": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.slotId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.droppable": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.eligibleSlots": [
+      "list"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.eligibleSlots[]": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.firstName": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.fullName": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.id": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.injured": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.injuryStatus": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.lastName": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.lastNewsDate": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.lastVideoDate": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.outlooks": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.outlooks.outlooksByWeek": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.outlooks.outlooksByWeek.2": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.outlooks.outlooksByWeek.3": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.outlooks.outlooksByWeek.4": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.outlooks.outlooksByWeek.5": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.outlooks.outlooksByWeek.6": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.outlooks.outlooksByWeek.7": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.outlooks.outlooksByWeek.8": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.ownership": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.ownership.auctionValueAverage": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.ownership.averageDraftPosition": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.ownership.percentChange": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.ownership.percentOwned": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.ownership.percentStarted": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.proTeamId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.0": [
+      "list"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.0[]": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.0[].auctionValue": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.0[].averageRank": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.0[].published": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.0[].rank": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.0[].rankSourceId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.0[].rankType": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.0[].slotId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.1": [
+      "list"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.1[]": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.1[].auctionValue": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.1[].averageRank": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.1[].published": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.1[].rank": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.1[].rankSourceId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.1[].rankType": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.1[].slotId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.2": [
+      "list"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.2[]": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.2[].auctionValue": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.2[].averageRank": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.2[].published": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.2[].rank": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.2[].rankSourceId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.2[].rankType": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.2[].slotId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.3": [
+      "list"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.3[]": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.3[].auctionValue": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.3[].averageRank": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.3[].published": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.3[].rank": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.3[].rankSourceId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.3[].rankType": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.3[].slotId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.4": [
+      "list"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.4[]": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.4[].auctionValue": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.4[].averageRank": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.4[].published": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.4[].rank": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.4[].rankSourceId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.4[].rankType": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.4[].slotId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.5": [
+      "list"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.5[]": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.5[].auctionValue": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.5[].averageRank": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.5[].published": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.5[].rank": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.5[].rankSourceId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.5[].rankType": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.5[].slotId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.6": [
+      "list"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.6[]": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.6[].auctionValue": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.6[].averageRank": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.6[].published": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.6[].rank": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.6[].rankSourceId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.6[].rankType": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.6[].slotId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.7": [
+      "list"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.7[]": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.7[].auctionValue": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.7[].averageRank": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.7[].published": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.7[].rank": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.7[].rankSourceId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.7[].rankType": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.7[].slotId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.8": [
+      "list"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.8[]": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.8[].auctionValue": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.8[].averageRank": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.8[].published": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.8[].rank": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.8[].rankSourceId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.8[].rankType": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.rankings.8[].slotId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.seasonOutlook": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats": [
+      "list"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[]": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedAverage": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.101": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.102": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.103": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.104": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.116": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.118": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.125": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.16": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.17": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.18": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.19": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.20": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.24": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.25": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.26": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.37": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.38": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.4": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.43": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.44": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.48": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.53": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.56": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.57": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.6": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.63": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.72": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.89": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.90": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.91": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.93": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.95": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.96": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.97": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.98": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.99": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedTotal": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedTotalCeiling": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].externalId": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].id": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].proTeamId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].scoringPeriodId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].seasonId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].statSourceId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].statSplitTypeId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.0": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.1": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.10": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.100": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.101": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.102": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.103": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.104": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.105": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.106": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.107": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.108": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.109": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.11": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.110": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.111": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.112": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.113": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.114": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.115": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.116": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.117": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.118": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.119": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.12": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.120": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.121": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.122": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.123": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.124": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.125": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.126": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.127": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.128": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.129": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.13": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.130": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.131": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.132": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.133": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.134": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.135": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.136": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.137": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.14": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.15": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.155": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.156": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.158": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.16": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.17": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.175": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.176": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.177": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.178": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.179": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.18": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.180": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.181": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.182": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.183": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.184": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.185": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.186": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.187": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.188": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.189": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.19": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.190": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.191": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.192": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.193": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.194": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.195": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.196": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.2": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.20": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.21": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.210": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.211": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.212": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.213": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.22": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.23": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.24": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.25": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.26": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.27": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.28": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.29": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.3": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.30": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.31": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.32": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.33": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.34": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.35": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.36": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.37": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.38": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.39": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.4": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.40": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.41": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.42": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.43": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.44": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.45": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.46": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.47": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.48": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.49": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.5": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.50": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.51": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.52": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.53": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.54": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.55": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.56": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.57": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.58": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.59": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.6": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.60": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.61": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.62": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.63": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.64": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.65": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.66": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.67": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.68": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.69": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.7": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.70": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.71": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.72": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.73": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.8": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.89": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.9": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.90": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.91": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.92": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.93": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.94": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.95": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.96": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.97": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.98": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.99": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.0": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.1": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.101": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.102": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.103": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.104": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.106": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.113": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.114": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.115": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.120": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.127": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.15": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.16": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.19": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.20": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.23": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.24": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.25": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.26": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.3": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.35": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.36": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.4": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.42": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.43": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.44": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.45": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.46": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.53": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.58": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.63": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.64": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.68": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.72": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.93": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.94": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.95": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.96": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.97": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.98": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.99": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.player.universeId": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.ratings": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.ratings.0": [
+      "dict"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.ratings.0.positionalRanking": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.ratings.0.totalRanking": [
+      "int"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.ratings.0.totalRating": [
+      "float"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.rosterLocked": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.status": [
+      "str"
+    ],
+    "$.teams[].roster.entries[].playerPoolEntry.tradeLocked": [
+      "bool"
+    ],
+    "$.teams[].roster.entries[].status": [
+      "str"
+    ],
+    "$.teams[].roster.tradeReservedEntries": [
+      "int"
+    ],
+    "$.teams[].tradeBlock": [
+      "dict"
+    ],
+    "$.teams[].transactionCounter": [
+      "dict"
+    ],
+    "$.teams[].transactionCounter.acquisitionBudgetSpent": [
+      "int"
+    ],
+    "$.teams[].transactionCounter.acquisitions": [
+      "int"
+    ],
+    "$.teams[].transactionCounter.drops": [
+      "int"
+    ],
+    "$.teams[].transactionCounter.matchupAcquisitionTotals": [
+      "dict"
+    ],
+    "$.teams[].transactionCounter.matchupAcquisitionTotals.1": [
+      "int"
+    ],
+    "$.teams[].transactionCounter.matchupAcquisitionTotals.2": [
+      "int"
+    ],
+    "$.teams[].transactionCounter.matchupAcquisitionTotals.3": [
+      "int"
+    ],
+    "$.teams[].transactionCounter.matchupAcquisitionTotals.4": [
+      "int"
+    ],
+    "$.teams[].transactionCounter.matchupAcquisitionTotals.5": [
+      "int"
+    ],
+    "$.teams[].transactionCounter.matchupAcquisitionTotals.6": [
+      "int"
+    ],
+    "$.teams[].transactionCounter.matchupAcquisitionTotals.7": [
+      "int"
+    ],
+    "$.teams[].transactionCounter.matchupAcquisitionTotals.8": [
+      "int"
+    ],
+    "$.teams[].transactionCounter.misc": [
+      "int"
+    ],
+    "$.teams[].transactionCounter.moveToActive": [
+      "int"
+    ],
+    "$.teams[].transactionCounter.moveToIR": [
+      "int"
+    ],
+    "$.teams[].transactionCounter.paid": [
+      "float"
+    ],
+    "$.teams[].transactionCounter.teamCharges": [
+      "float"
+    ],
+    "$.teams[].transactionCounter.trades": [
+      "int"
+    ],
+    "$.teams[].valuesByStat": [
+      "dict"
+    ],
+    "$.teams[].valuesByStat.101": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.102": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.103": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.104": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.116": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.118": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.125": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.16": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.17": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.18": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.19": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.20": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.206": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.209": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.24": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.25": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.26": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.37": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.38": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.4": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.43": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.44": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.48": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.53": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.56": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.57": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.6": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.63": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.72": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.89": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.90": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.91": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.93": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.95": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.96": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.97": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.98": [
+      "float"
+    ],
+    "$.teams[].valuesByStat.99": [
+      "float"
+    ],
+    "$.teams[].waiverRank": [
+      "int"
+    ],
+    "$.teams[].watchList": [
+      "list"
+    ],
+    "$.teams[].watchList[]": [
+      "int"
+    ]
+  }
+}

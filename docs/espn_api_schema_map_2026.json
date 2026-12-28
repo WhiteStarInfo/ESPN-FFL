@@ -1,0 +1,3785 @@
+{
+  "title": "ESPN Fantasy Football API schema map (observed)",
+  "captured_on": "2026-12-18",
+  "season": 2026,
+  "current_scoring_period_at_capture": 15,
+  "sample_week": 14,
+  "base_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl",
+  "auth": {
+    "cookies": [
+      "espn_s2",
+      "SWID"
+    ],
+    "cookie_domain": ".espn.com"
+  },
+  "endpoints": {
+    "league_main": {
+      "name": "League core",
+      "request": "GET {BASE}/seasons/{season}/segments/0/leagues/{leagueId}?view=mSettings&view=mTeam&view=mRoster&view=mSchedule&view=mMatchupScore&view=mBoxscore",
+      "purpose": "Settings, teams/standings, members, current rosters, full season schedule, status/current week.",
+      "paths": {
+        "$": [
+          "dict"
+        ],
+        "$.draftDetail": [
+          "dict"
+        ],
+        "$.draftDetail.drafted": [
+          "bool"
+        ],
+        "$.draftDetail.inProgress": [
+          "bool"
+        ],
+        "$.gameId": [
+          "int"
+        ],
+        "$.id": [
+          "int"
+        ],
+        "$.members": [
+          "list"
+        ],
+        "$.members[]": [
+          "dict"
+        ],
+        "$.members[].displayName": [
+          "str"
+        ],
+        "$.members[].firstName": [
+          "str"
+        ],
+        "$.members[].id": [
+          "str"
+        ],
+        "$.members[].lastName": [
+          "str"
+        ],
+        "$.members[].notificationSettings": [
+          "list"
+        ],
+        "$.members[].notificationSettings[]": [
+          "dict"
+        ],
+        "$.members[].notificationSettings[].enabled": [
+          "bool"
+        ],
+        "$.members[].notificationSettings[].forId": [
+          "int"
+        ],
+        "$.members[].notificationSettings[].id": [
+          "str"
+        ],
+        "$.members[].notificationSettings[].type": [
+          "str"
+        ],
+        "$.schedule": [
+          "list"
+        ],
+        "$.schedule[]": [
+          "dict"
+        ],
+        "$.schedule[].away": [
+          "dict"
+        ],
+        "$.schedule[].away.adjustment": [
+          "float"
+        ],
+        "$.schedule[].away.cumulativeScore": [
+          "dict"
+        ],
+        "$.schedule[].away.cumulativeScore.losses": [
+          "int"
+        ],
+        "$.schedule[].away.cumulativeScore.scoreByStat": [
+          "dict"
+        ],
+        "$.schedule[].away.cumulativeScore.scoreByStat.{id}": [
+          "dict"
+        ],
+        "$.schedule[].away.cumulativeScore.scoreByStat.{id}.ineligible": [
+          "bool"
+        ],
+        "$.schedule[].away.cumulativeScore.scoreByStat.{id}.rank": [
+          "float"
+        ],
+        "$.schedule[].away.cumulativeScore.scoreByStat.{id}.result": [
+          "NoneType"
+        ],
+        "$.schedule[].away.cumulativeScore.scoreByStat.{id}.score": [
+          "float"
+        ],
+        "$.schedule[].away.cumulativeScore.statBySlot": [
+          "NoneType"
+        ],
+        "$.schedule[].away.cumulativeScore.ties": [
+          "int"
+        ],
+        "$.schedule[].away.cumulativeScore.wins": [
+          "int"
+        ],
+        "$.schedule[].away.eliminationMatchupPeriod": [
+          "int"
+        ],
+        "$.schedule[].away.pointsByScoringPeriod": [
+          "dict"
+        ],
+        "$.schedule[].away.pointsByScoringPeriod.{id}": [
+          "float"
+        ],
+        "$.schedule[].away.teamId": [
+          "int"
+        ],
+        "$.schedule[].away.tiebreak": [
+          "float"
+        ],
+        "$.schedule[].away.totalPoints": [
+          "float"
+        ],
+        "$.schedule[].home": [
+          "dict"
+        ],
+        "$.schedule[].home.adjustment": [
+          "float"
+        ],
+        "$.schedule[].home.cumulativeScore": [
+          "dict"
+        ],
+        "$.schedule[].home.cumulativeScore.losses": [
+          "int"
+        ],
+        "$.schedule[].home.cumulativeScore.scoreByStat": [
+          "dict"
+        ],
+        "$.schedule[].home.cumulativeScore.scoreByStat.{id}": [
+          "dict"
+        ],
+        "$.schedule[].home.cumulativeScore.scoreByStat.{id}.ineligible": [
+          "bool"
+        ],
+        "$.schedule[].home.cumulativeScore.scoreByStat.{id}.rank": [
+          "float"
+        ],
+        "$.schedule[].home.cumulativeScore.scoreByStat.{id}.result": [
+          "NoneType"
+        ],
+        "$.schedule[].home.cumulativeScore.scoreByStat.{id}.score": [
+          "float"
+        ],
+        "$.schedule[].home.cumulativeScore.statBySlot": [
+          "NoneType"
+        ],
+        "$.schedule[].home.cumulativeScore.ties": [
+          "int"
+        ],
+        "$.schedule[].home.cumulativeScore.wins": [
+          "int"
+        ],
+        "$.schedule[].home.eliminationMatchupPeriod": [
+          "int"
+        ],
+        "$.schedule[].home.pointsByScoringPeriod": [
+          "dict"
+        ],
+        "$.schedule[].home.pointsByScoringPeriod.{id}": [
+          "float"
+        ],
+        "$.schedule[].home.teamId": [
+          "int"
+        ],
+        "$.schedule[].home.tiebreak": [
+          "float"
+        ],
+        "$.schedule[].home.totalPoints": [
+          "float"
+        ],
+        "$.schedule[].id": [
+          "int"
+        ],
+        "$.schedule[].matchupPeriodId": [
+          "int"
+        ],
+        "$.schedule[].playoffTierType": [
+          "str"
+        ],
+        "$.schedule[].winner": [
+          "str"
+        ],
+        "$.scoringPeriodId": [
+          "int"
+        ],
+        "$.seasonId": [
+          "int"
+        ],
+        "$.segmentId": [
+          "int"
+        ],
+        "$.settings": [
+          "dict"
+        ],
+        "$.settings.acquisitionSettings": [
+          "dict"
+        ],
+        "$.settings.acquisitionSettings.acquisitionBudget": [
+          "int"
+        ],
+        "$.settings.acquisitionSettings.acquisitionLimit": [
+          "int"
+        ],
+        "$.settings.acquisitionSettings.acquisitionType": [
+          "str"
+        ],
+        "$.settings.acquisitionSettings.finalPlaceTransactionEligible": [
+          "int"
+        ],
+        "$.settings.acquisitionSettings.isUsingAcquisitionBudget": [
+          "bool"
+        ],
+        "$.settings.acquisitionSettings.matchupAcquisitionLimit": [
+          "float"
+        ],
+        "$.settings.acquisitionSettings.matchupLimitPerScoringPeriod": [
+          "bool"
+        ],
+        "$.settings.acquisitionSettings.minimumBid": [
+          "int"
+        ],
+        "$.settings.acquisitionSettings.transactionLockingEnabled": [
+          "bool"
+        ],
+        "$.settings.acquisitionSettings.waiverHours": [
+          "int"
+        ],
+        "$.settings.acquisitionSettings.waiverOrderReset": [
+          "bool"
+        ],
+        "$.settings.acquisitionSettings.waiverProcessDays": [
+          "list"
+        ],
+        "$.settings.acquisitionSettings.waiverProcessDays[]": [
+          "str"
+        ],
+        "$.settings.acquisitionSettings.waiverProcessHour": [
+          "int"
+        ],
+        "$.settings.draftSettings": [
+          "dict"
+        ],
+        "$.settings.draftSettings.auctionBudget": [
+          "int"
+        ],
+        "$.settings.draftSettings.availableDate": [
+          "int"
+        ],
+        "$.settings.draftSettings.date": [
+          "int"
+        ],
+        "$.settings.draftSettings.isTradingEnabled": [
+          "bool"
+        ],
+        "$.settings.draftSettings.keeperCount": [
+          "int"
+        ],
+        "$.settings.draftSettings.keeperCountFuture": [
+          "int"
+        ],
+        "$.settings.draftSettings.keeperOrderType": [
+          "str"
+        ],
+        "$.settings.draftSettings.leagueSubType": [
+          "str"
+        ],
+        "$.settings.draftSettings.orderType": [
+          "str"
+        ],
+        "$.settings.draftSettings.pickOrder": [
+          "list"
+        ],
+        "$.settings.draftSettings.pickOrder[]": [
+          "int"
+        ],
+        "$.settings.draftSettings.timePerSelection": [
+          "int"
+        ],
+        "$.settings.draftSettings.type": [
+          "str"
+        ],
+        "$.settings.financeSettings": [
+          "dict"
+        ],
+        "$.settings.financeSettings.entryFee": [
+          "float"
+        ],
+        "$.settings.financeSettings.miscFee": [
+          "float"
+        ],
+        "$.settings.financeSettings.perLoss": [
+          "float"
+        ],
+        "$.settings.financeSettings.perTrade": [
+          "float"
+        ],
+        "$.settings.financeSettings.playerAcquisition": [
+          "float"
+        ],
+        "$.settings.financeSettings.playerDrop": [
+          "float"
+        ],
+        "$.settings.financeSettings.playerMoveToActive": [
+          "float"
+        ],
+        "$.settings.financeSettings.playerMoveToIR": [
+          "float"
+        ],
+        "$.settings.isAutoReactivate": [
+          "bool"
+        ],
+        "$.settings.isCustomizable": [
+          "bool"
+        ],
+        "$.settings.isPublic": [
+          "bool"
+        ],
+        "$.settings.name": [
+          "str"
+        ],
+        "$.settings.restrictionType": [
+          "str"
+        ],
+        "$.settings.rosterSettings": [
+          "dict"
+        ],
+        "$.settings.rosterSettings.autoPilotTypeSupported": [
+          "str"
+        ],
+        "$.settings.rosterSettings.isBenchUnlimited": [
+          "bool"
+        ],
+        "$.settings.rosterSettings.isUsingUndroppableList": [
+          "bool"
+        ],
+        "$.settings.rosterSettings.lineupLocktimeType": [
+          "str"
+        ],
+        "$.settings.rosterSettings.lineupSlotCounts": [
+          "dict"
+        ],
+        "$.settings.rosterSettings.lineupSlotCounts.{id}": [
+          "int"
+        ],
+        "$.settings.rosterSettings.lineupSlotStatLimits": [
+          "dict"
+        ],
+        "$.settings.rosterSettings.moveLimit": [
+          "int"
+        ],
+        "$.settings.rosterSettings.positionLimits": [
+          "dict"
+        ],
+        "$.settings.rosterSettings.positionLimits.{id}": [
+          "int"
+        ],
+        "$.settings.rosterSettings.rosterLocktimeType": [
+          "str"
+        ],
+        "$.settings.rosterSettings.universeIds": [
+          "list"
+        ],
+        "$.settings.rosterSettings.universeIds[]": [
+          "int"
+        ],
+        "$.settings.scheduleSettings": [
+          "dict"
+        ],
+        "$.settings.scheduleSettings.consolationLadderDisabled": [
+          "bool"
+        ],
+        "$.settings.scheduleSettings.divisions": [
+          "list"
+        ],
+        "$.settings.scheduleSettings.divisions[]": [
+          "dict"
+        ],
+        "$.settings.scheduleSettings.divisions[].id": [
+          "int"
+        ],
+        "$.settings.scheduleSettings.divisions[].name": [
+          "str"
+        ],
+        "$.settings.scheduleSettings.divisions[].size": [
+          "int"
+        ],
+        "$.settings.scheduleSettings.matchupPeriodCount": [
+          "int"
+        ],
+        "$.settings.scheduleSettings.matchupPeriodLength": [
+          "int"
+        ],
+        "$.settings.scheduleSettings.matchupPeriods": [
+          "dict"
+        ],
+        "$.settings.scheduleSettings.matchupPeriods.{id}": [
+          "list"
+        ],
+        "$.settings.scheduleSettings.matchupPeriods.{id}[]": [
+          "int"
+        ],
+        "$.settings.scheduleSettings.periodTypeId": [
+          "int"
+        ],
+        "$.settings.scheduleSettings.playoffMatchupPeriodLength": [
+          "int"
+        ],
+        "$.settings.scheduleSettings.playoffMatchupPeriodLengthByRound": [
+          "dict"
+        ],
+        "$.settings.scheduleSettings.playoffReseed": [
+          "bool"
+        ],
+        "$.settings.scheduleSettings.playoffSeedingRule": [
+          "str"
+        ],
+        "$.settings.scheduleSettings.playoffSeedingRuleBy": [
+          "int"
+        ],
+        "$.settings.scheduleSettings.playoffTeamCount": [
+          "int"
+        ],
+        "$.settings.scheduleSettings.proSeasonType": [
+          "str"
+        ],
+        "$.settings.scheduleSettings.variablePlayoffMatchupPeriodLength": [
+          "bool"
+        ],
+        "$.settings.scoringSettings": [
+          "dict"
+        ],
+        "$.settings.scoringSettings.allowOutOfPositionScoring": [
+          "bool"
+        ],
+        "$.settings.scoringSettings.homeTeamBonus": [
+          "int"
+        ],
+        "$.settings.scoringSettings.matchupTieRule": [
+          "str"
+        ],
+        "$.settings.scoringSettings.matchupTieRuleBy": [
+          "int"
+        ],
+        "$.settings.scoringSettings.playerRankType": [
+          "str"
+        ],
+        "$.settings.scoringSettings.playoffHomeTeamBonus": [
+          "int"
+        ],
+        "$.settings.scoringSettings.playoffMatchupTieRule": [
+          "str"
+        ],
+        "$.settings.scoringSettings.playoffMatchupTieRuleBy": [
+          "int"
+        ],
+        "$.settings.scoringSettings.scoringItems": [
+          "list"
+        ],
+        "$.settings.scoringSettings.scoringItems[]": [
+          "dict"
+        ],
+        "$.settings.scoringSettings.scoringItems[].isReverseItem": [
+          "bool"
+        ],
+        "$.settings.scoringSettings.scoringItems[].leagueRanking": [
+          "float"
+        ],
+        "$.settings.scoringSettings.scoringItems[].leagueTotal": [
+          "float"
+        ],
+        "$.settings.scoringSettings.scoringItems[].points": [
+          "float"
+        ],
+        "$.settings.scoringSettings.scoringItems[].pointsOverrides": [
+          "dict"
+        ],
+        "$.settings.scoringSettings.scoringItems[].pointsOverrides.{id}": [
+          "float"
+        ],
+        "$.settings.scoringSettings.scoringItems[].statId": [
+          "int"
+        ],
+        "$.settings.scoringSettings.scoringType": [
+          "str"
+        ],
+        "$.settings.size": [
+          "int"
+        ],
+        "$.settings.tradeSettings": [
+          "dict"
+        ],
+        "$.settings.tradeSettings.allowOutOfUniverse": [
+          "bool"
+        ],
+        "$.settings.tradeSettings.deadlineDate": [
+          "int"
+        ],
+        "$.settings.tradeSettings.max": [
+          "int"
+        ],
+        "$.settings.tradeSettings.revisionHours": [
+          "int"
+        ],
+        "$.settings.tradeSettings.vetoVotesRequired": [
+          "int"
+        ],
+        "$.status": [
+          "dict"
+        ],
+        "$.status.activatedDate": [
+          "int"
+        ],
+        "$.status.createdAsLeagueType": [
+          "int"
+        ],
+        "$.status.currentLeagueType": [
+          "int"
+        ],
+        "$.status.currentMatchupPeriod": [
+          "int"
+        ],
+        "$.status.finalScoringPeriod": [
+          "int"
+        ],
+        "$.status.firstScoringPeriod": [
+          "int"
+        ],
+        "$.status.isActive": [
+          "bool"
+        ],
+        "$.status.isExpired": [
+          "bool"
+        ],
+        "$.status.isFull": [
+          "bool"
+        ],
+        "$.status.isPlayoffMatchupEdited": [
+          "bool"
+        ],
+        "$.status.isToBeDeleted": [
+          "bool"
+        ],
+        "$.status.isViewable": [
+          "bool"
+        ],
+        "$.status.isWaiverOrderEdited": [
+          "bool"
+        ],
+        "$.status.latestScoringPeriod": [
+          "int"
+        ],
+        "$.status.previousSeasons": [
+          "list"
+        ],
+        "$.status.previousSeasons[]": [
+          "int"
+        ],
+        "$.status.standingsUpdateDate": [
+          "int"
+        ],
+        "$.status.teamsJoined": [
+          "int"
+        ],
+        "$.status.transactionScoringPeriod": [
+          "int"
+        ],
+        "$.status.waiverLastExecutionDate": [
+          "int"
+        ],
+        "$.status.waiverProcessStatus": [
+          "dict"
+        ],
+        "$.status.waiverProcessStatus.{timestamp}": [
+          "int"
+        ],
+        "$.teams": [
+          "list"
+        ],
+        "$.teams[]": [
+          "dict"
+        ],
+        "$.teams[].abbrev": [
+          "str"
+        ],
+        "$.teams[].currentProjectedRank": [
+          "int"
+        ],
+        "$.teams[].divisionId": [
+          "int"
+        ],
+        "$.teams[].draftDayProjectedRank": [
+          "int"
+        ],
+        "$.teams[].draftStrategy": [
+          "dict"
+        ],
+        "$.teams[].draftStrategy.futureKeeperPlayerIds": [
+          "list"
+        ],
+        "$.teams[].draftStrategy.keeperPlayerIds": [
+          "list"
+        ],
+        "$.teams[].eliminated": [
+          "bool"
+        ],
+        "$.teams[].eliminationMatchupPeriod": [
+          "int"
+        ],
+        "$.teams[].id": [
+          "int"
+        ],
+        "$.teams[].isActive": [
+          "bool"
+        ],
+        "$.teams[].isTransactionLocked": [
+          "bool"
+        ],
+        "$.teams[].logo": [
+          "str"
+        ],
+        "$.teams[].logoType": [
+          "str"
+        ],
+        "$.teams[].name": [
+          "str"
+        ],
+        "$.teams[].owners": [
+          "list"
+        ],
+        "$.teams[].owners[]": [
+          "str"
+        ],
+        "$.teams[].playoffSeed": [
+          "int"
+        ],
+        "$.teams[].points": [
+          "float"
+        ],
+        "$.teams[].pointsAdjusted": [
+          "float"
+        ],
+        "$.teams[].pointsDelta": [
+          "float"
+        ],
+        "$.teams[].primaryOwner": [
+          "str"
+        ],
+        "$.teams[].rankCalculatedFinal": [
+          "int"
+        ],
+        "$.teams[].rankFinal": [
+          "int"
+        ],
+        "$.teams[].record": [
+          "dict"
+        ],
+        "$.teams[].record.away": [
+          "dict"
+        ],
+        "$.teams[].record.away.gamesBack": [
+          "float"
+        ],
+        "$.teams[].record.away.losses": [
+          "int"
+        ],
+        "$.teams[].record.away.percentage": [
+          "float"
+        ],
+        "$.teams[].record.away.pointsAgainst": [
+          "float"
+        ],
+        "$.teams[].record.away.pointsFor": [
+          "float"
+        ],
+        "$.teams[].record.away.streakLength": [
+          "int"
+        ],
+        "$.teams[].record.away.streakType": [
+          "str"
+        ],
+        "$.teams[].record.away.ties": [
+          "int"
+        ],
+        "$.teams[].record.away.wins": [
+          "int"
+        ],
+        "$.teams[].record.division": [
+          "dict"
+        ],
+        "$.teams[].record.division.gamesBack": [
+          "float"
+        ],
+        "$.teams[].record.division.losses": [
+          "int"
+        ],
+        "$.teams[].record.division.percentage": [
+          "float"
+        ],
+        "$.teams[].record.division.pointsAgainst": [
+          "float"
+        ],
+        "$.teams[].record.division.pointsFor": [
+          "float"
+        ],
+        "$.teams[].record.division.streakLength": [
+          "int"
+        ],
+        "$.teams[].record.division.streakType": [
+          "str"
+        ],
+        "$.teams[].record.division.ties": [
+          "int"
+        ],
+        "$.teams[].record.division.wins": [
+          "int"
+        ],
+        "$.teams[].record.home": [
+          "dict"
+        ],
+        "$.teams[].record.home.gamesBack": [
+          "float"
+        ],
+        "$.teams[].record.home.losses": [
+          "int"
+        ],
+        "$.teams[].record.home.percentage": [
+          "float"
+        ],
+        "$.teams[].record.home.pointsAgainst": [
+          "float"
+        ],
+        "$.teams[].record.home.pointsFor": [
+          "float"
+        ],
+        "$.teams[].record.home.streakLength": [
+          "int"
+        ],
+        "$.teams[].record.home.streakType": [
+          "str"
+        ],
+        "$.teams[].record.home.ties": [
+          "int"
+        ],
+        "$.teams[].record.home.wins": [
+          "int"
+        ],
+        "$.teams[].record.overall": [
+          "dict"
+        ],
+        "$.teams[].record.overall.gamesBack": [
+          "float"
+        ],
+        "$.teams[].record.overall.losses": [
+          "int"
+        ],
+        "$.teams[].record.overall.percentage": [
+          "float"
+        ],
+        "$.teams[].record.overall.pointsAgainst": [
+          "float"
+        ],
+        "$.teams[].record.overall.pointsFor": [
+          "float"
+        ],
+        "$.teams[].record.overall.streakLength": [
+          "int"
+        ],
+        "$.teams[].record.overall.streakType": [
+          "str"
+        ],
+        "$.teams[].record.overall.ties": [
+          "int"
+        ],
+        "$.teams[].record.overall.wins": [
+          "int"
+        ],
+        "$.teams[].roster": [
+          "dict"
+        ],
+        "$.teams[].roster.appliedStatTotal": [
+          "float"
+        ],
+        "$.teams[].roster.entries": [
+          "list"
+        ],
+        "$.teams[].roster.entries[]": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].acquisitionDate": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].acquisitionType": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].injuryStatus": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].lineupSlotId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].pendingTransactionIds": [
+          "NoneType"
+        ],
+        "$.teams[].roster.entries[].playerId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.appliedStatTotal": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.id": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.keeperValue": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.keeperValueFuture": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.lineupLocked": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.onTeamId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.active": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.defaultPositionId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.auctionValue": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.published": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.rank": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.rankSourceId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.rankType": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.slotId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.auctionValue": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.published": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.rank": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.rankSourceId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.rankType": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.slotId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.auctionValue": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.published": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.rank": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.rankSourceId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.rankType": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.slotId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.auctionValue": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.published": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.rank": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.rankSourceId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.rankType": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.slotId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.droppable": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.eligibleSlots": [
+          "list"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.eligibleSlots[]": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.firstName": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.fullName": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.id": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.injured": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.injuryStatus": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.lastName": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.lastNewsDate": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.lastVideoDate": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.outlooks": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.outlooks.outlooksByWeek": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.outlooks.outlooksByWeek.{id}": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.ownership": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.ownership.auctionValueAverage": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.ownership.averageDraftPosition": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.ownership.percentChange": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.ownership.percentOwned": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.ownership.percentStarted": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.proTeamId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}": [
+          "list"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[]": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[].auctionValue": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[].averageRank": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[].published": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[].rank": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[].rankSourceId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[].rankType": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[].slotId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.seasonOutlook": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats": [
+          "list"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[]": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedAverage": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.{id}": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedTotal": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedTotalCeiling": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].externalId": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].id": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].proTeamId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].scoringPeriodId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].seasonId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].statSourceId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].statSplitTypeId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.{id}": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.{id}": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.universeId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.ratings": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.ratings.{id}": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.ratings.{id}.positionalRanking": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.ratings.{id}.totalRanking": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.ratings.{id}.totalRating": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.rosterLocked": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.status": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.tradeLocked": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].status": [
+          "str"
+        ],
+        "$.teams[].roster.tradeReservedEntries": [
+          "int"
+        ],
+        "$.teams[].tradeBlock": [
+          "dict"
+        ],
+        "$.teams[].transactionCounter": [
+          "dict"
+        ],
+        "$.teams[].transactionCounter.acquisitionBudgetSpent": [
+          "int"
+        ],
+        "$.teams[].transactionCounter.acquisitions": [
+          "int"
+        ],
+        "$.teams[].transactionCounter.drops": [
+          "int"
+        ],
+        "$.teams[].transactionCounter.matchupAcquisitionTotals": [
+          "dict"
+        ],
+        "$.teams[].transactionCounter.matchupAcquisitionTotals.{id}": [
+          "int"
+        ],
+        "$.teams[].transactionCounter.misc": [
+          "int"
+        ],
+        "$.teams[].transactionCounter.moveToActive": [
+          "int"
+        ],
+        "$.teams[].transactionCounter.moveToIR": [
+          "int"
+        ],
+        "$.teams[].transactionCounter.paid": [
+          "float"
+        ],
+        "$.teams[].transactionCounter.teamCharges": [
+          "float"
+        ],
+        "$.teams[].transactionCounter.trades": [
+          "int"
+        ],
+        "$.teams[].valuesByStat": [
+          "dict"
+        ],
+        "$.teams[].valuesByStat.{id}": [
+          "float"
+        ],
+        "$.teams[].waiverRank": [
+          "int"
+        ],
+        "$.teams[].watchList": [
+          "list"
+        ],
+        "$.teams[].watchList[]": [
+          "int"
+        ]
+      }
+    },
+    "league_week": {
+      "name": "League week (boxscore)",
+      "request": "GET {BASE}/seasons/{season}/segments/0/leagues/{leagueId}?view=mBoxscore&view=mMatchupScore&view=mScoreboard&view=mRoster&scoringPeriodId={week}",
+      "purpose": "Per-matchup rosters with player stats for one scoring period. Source of every `Week N` row.",
+      "paths": {
+        "$": [
+          "dict"
+        ],
+        "$.draftDetail": [
+          "dict"
+        ],
+        "$.draftDetail.drafted": [
+          "bool"
+        ],
+        "$.draftDetail.inProgress": [
+          "bool"
+        ],
+        "$.gameId": [
+          "int"
+        ],
+        "$.id": [
+          "int"
+        ],
+        "$.schedule": [
+          "list"
+        ],
+        "$.schedule[]": [
+          "dict"
+        ],
+        "$.schedule[].away": [
+          "dict"
+        ],
+        "$.schedule[].away.adjustment": [
+          "float"
+        ],
+        "$.schedule[].away.cumulativeScore": [
+          "dict"
+        ],
+        "$.schedule[].away.cumulativeScore.losses": [
+          "int"
+        ],
+        "$.schedule[].away.cumulativeScore.scoreByStat": [
+          "dict"
+        ],
+        "$.schedule[].away.cumulativeScore.scoreByStat.{id}": [
+          "dict"
+        ],
+        "$.schedule[].away.cumulativeScore.scoreByStat.{id}.ineligible": [
+          "bool"
+        ],
+        "$.schedule[].away.cumulativeScore.scoreByStat.{id}.rank": [
+          "float"
+        ],
+        "$.schedule[].away.cumulativeScore.scoreByStat.{id}.result": [
+          "NoneType"
+        ],
+        "$.schedule[].away.cumulativeScore.scoreByStat.{id}.score": [
+          "float"
+        ],
+        "$.schedule[].away.cumulativeScore.statBySlot": [
+          "NoneType"
+        ],
+        "$.schedule[].away.cumulativeScore.ties": [
+          "int"
+        ],
+        "$.schedule[].away.cumulativeScore.wins": [
+          "int"
+        ],
+        "$.schedule[].away.eliminationMatchupPeriod": [
+          "int"
+        ],
+        "$.schedule[].away.pointsByScoringPeriod": [
+          "dict"
+        ],
+        "$.schedule[].away.pointsByScoringPeriod.{id}": [
+          "float"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.appliedStatTotal": [
+          "float"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries": [
+          "list"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[]": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].injuryStatus": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].lineupSlotId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.appliedStatTotal": [
+          "float"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.id": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.onTeamId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.active": [
+          "bool"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.defaultPositionId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.eligibleSlots": [
+          "list"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.eligibleSlots[]": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.firstName": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.fullName": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.id": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.injured": [
+          "bool"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.injuryStatus": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.jersey": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.lastName": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.proTeamId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats": [
+          "list"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[]": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].appliedStats": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].appliedStats.{id}": [
+          "float"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].appliedTotal": [
+          "float"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].appliedTotalCeiling": [
+          "float"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].externalId": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].id": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].lastUpdateInfo": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].proTeamId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].scoringPeriodId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].seasonId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].statSourceId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].statSplitTypeId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].stats": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].stats.{id}": [
+          "float"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].variance": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].variance.{id}": [
+          "float"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.universeId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.status": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForCurrentScoringPeriod.entries[].status": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.appliedStatTotal": [
+          "float"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries": [
+          "list"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[]": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].injuryStatus": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].lineupSlotId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.appliedStatTotal": [
+          "float"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.id": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.onTeamId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.active": [
+          "bool"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.defaultPositionId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.eligibleSlots": [
+          "list"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.eligibleSlots[]": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.firstName": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.fullName": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.id": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.injured": [
+          "bool"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.injuryStatus": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.jersey": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.lastName": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.proTeamId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats": [
+          "list"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[]": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].appliedStats": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].appliedStats.{id}": [
+          "float"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].appliedTotal": [
+          "float"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].id": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].proTeamId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].scoringPeriodId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].seasonId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].statSourceId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].statSplitTypeId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].stats": [
+          "dict"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].stats.{id}": [
+          "float"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.player.universeId": [
+          "int"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].playerPoolEntry.status": [
+          "str"
+        ],
+        "$.schedule[].away.rosterForMatchupPeriod.entries[].status": [
+          "str"
+        ],
+        "$.schedule[].away.teamId": [
+          "int"
+        ],
+        "$.schedule[].away.tiebreak": [
+          "float"
+        ],
+        "$.schedule[].away.totalPoints": [
+          "float"
+        ],
+        "$.schedule[].away.totalProjectedPoints": [
+          "float"
+        ],
+        "$.schedule[].home": [
+          "dict"
+        ],
+        "$.schedule[].home.adjustment": [
+          "float"
+        ],
+        "$.schedule[].home.cumulativeScore": [
+          "dict"
+        ],
+        "$.schedule[].home.cumulativeScore.losses": [
+          "int"
+        ],
+        "$.schedule[].home.cumulativeScore.scoreByStat": [
+          "dict"
+        ],
+        "$.schedule[].home.cumulativeScore.scoreByStat.{id}": [
+          "dict"
+        ],
+        "$.schedule[].home.cumulativeScore.scoreByStat.{id}.ineligible": [
+          "bool"
+        ],
+        "$.schedule[].home.cumulativeScore.scoreByStat.{id}.rank": [
+          "float"
+        ],
+        "$.schedule[].home.cumulativeScore.scoreByStat.{id}.result": [
+          "NoneType"
+        ],
+        "$.schedule[].home.cumulativeScore.scoreByStat.{id}.score": [
+          "float"
+        ],
+        "$.schedule[].home.cumulativeScore.statBySlot": [
+          "NoneType"
+        ],
+        "$.schedule[].home.cumulativeScore.ties": [
+          "int"
+        ],
+        "$.schedule[].home.cumulativeScore.wins": [
+          "int"
+        ],
+        "$.schedule[].home.eliminationMatchupPeriod": [
+          "int"
+        ],
+        "$.schedule[].home.pointsByScoringPeriod": [
+          "dict"
+        ],
+        "$.schedule[].home.pointsByScoringPeriod.{id}": [
+          "float"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.appliedStatTotal": [
+          "float"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries": [
+          "list"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[]": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].injuryStatus": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].lineupSlotId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.appliedStatTotal": [
+          "float"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.id": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.onTeamId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.active": [
+          "bool"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.defaultPositionId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.eligibleSlots": [
+          "list"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.eligibleSlots[]": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.firstName": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.fullName": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.id": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.injured": [
+          "bool"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.injuryStatus": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.jersey": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.lastName": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.proTeamId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats": [
+          "list"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[]": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].appliedStats": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].appliedStats.{id}": [
+          "float"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].appliedTotal": [
+          "float"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].appliedTotalCeiling": [
+          "float"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].externalId": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].id": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].lastUpdateInfo": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].proTeamId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].scoringPeriodId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].seasonId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].statSourceId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].statSplitTypeId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].stats": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].stats.{id}": [
+          "float"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].variance": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.stats[].variance.{id}": [
+          "float"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.player.universeId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].playerPoolEntry.status": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForCurrentScoringPeriod.entries[].status": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.appliedStatTotal": [
+          "float"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries": [
+          "list"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[]": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].injuryStatus": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].lineupSlotId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.appliedStatTotal": [
+          "float"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.id": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.onTeamId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.active": [
+          "bool"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.defaultPositionId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.eligibleSlots": [
+          "list"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.eligibleSlots[]": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.firstName": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.fullName": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.id": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.injured": [
+          "bool"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.injuryStatus": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.jersey": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.lastName": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.proTeamId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats": [
+          "list"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[]": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].appliedStats": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].appliedStats.{id}": [
+          "float"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].appliedTotal": [
+          "float"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].id": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].proTeamId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].scoringPeriodId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].seasonId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].statSourceId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].statSplitTypeId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].stats": [
+          "dict"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.stats[].stats.{id}": [
+          "float"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.player.universeId": [
+          "int"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].playerPoolEntry.status": [
+          "str"
+        ],
+        "$.schedule[].home.rosterForMatchupPeriod.entries[].status": [
+          "str"
+        ],
+        "$.schedule[].home.teamId": [
+          "int"
+        ],
+        "$.schedule[].home.tiebreak": [
+          "float"
+        ],
+        "$.schedule[].home.totalPoints": [
+          "float"
+        ],
+        "$.schedule[].home.totalProjectedPoints": [
+          "float"
+        ],
+        "$.schedule[].id": [
+          "int"
+        ],
+        "$.schedule[].matchupPeriodId": [
+          "int"
+        ],
+        "$.schedule[].playoffTierType": [
+          "str"
+        ],
+        "$.schedule[].winner": [
+          "str"
+        ],
+        "$.scoringPeriodId": [
+          "int"
+        ],
+        "$.seasonId": [
+          "int"
+        ],
+        "$.segmentId": [
+          "int"
+        ],
+        "$.settings": [
+          "dict"
+        ],
+        "$.settings.isCustomizable": [
+          "bool"
+        ],
+        "$.settings.isPublic": [
+          "bool"
+        ],
+        "$.settings.scheduleSettings": [
+          "dict"
+        ],
+        "$.settings.scheduleSettings.divisions": [
+          "list"
+        ],
+        "$.settings.scheduleSettings.divisions[]": [
+          "dict"
+        ],
+        "$.settings.scheduleSettings.divisions[].id": [
+          "int"
+        ],
+        "$.settings.scheduleSettings.divisions[].name": [
+          "str"
+        ],
+        "$.settings.scheduleSettings.matchupPeriods": [
+          "dict"
+        ],
+        "$.settings.scheduleSettings.matchupPeriods.{id}": [
+          "list"
+        ],
+        "$.settings.scheduleSettings.matchupPeriods.{id}[]": [
+          "int"
+        ],
+        "$.settings.scheduleSettings.periodTypeId": [
+          "int"
+        ],
+        "$.settings.scoringSettings": [
+          "dict"
+        ],
+        "$.settings.scoringSettings.scoringItems": [
+          "list"
+        ],
+        "$.settings.scoringSettings.scoringItems[]": [
+          "dict"
+        ],
+        "$.settings.scoringSettings.scoringItems[].isReverseItem": [
+          "bool"
+        ],
+        "$.settings.scoringSettings.scoringItems[].points": [
+          "float"
+        ],
+        "$.settings.scoringSettings.scoringItems[].statId": [
+          "int"
+        ],
+        "$.status": [
+          "dict"
+        ],
+        "$.status.activatedDate": [
+          "int"
+        ],
+        "$.status.createdAsLeagueType": [
+          "int"
+        ],
+        "$.status.currentLeagueType": [
+          "int"
+        ],
+        "$.status.currentMatchupPeriod": [
+          "int"
+        ],
+        "$.status.finalScoringPeriod": [
+          "int"
+        ],
+        "$.status.firstScoringPeriod": [
+          "int"
+        ],
+        "$.status.isActive": [
+          "bool"
+        ],
+        "$.status.isExpired": [
+          "bool"
+        ],
+        "$.status.isFull": [
+          "bool"
+        ],
+        "$.status.isPlayoffMatchupEdited": [
+          "bool"
+        ],
+        "$.status.isToBeDeleted": [
+          "bool"
+        ],
+        "$.status.isViewable": [
+          "bool"
+        ],
+        "$.status.isWaiverOrderEdited": [
+          "bool"
+        ],
+        "$.status.latestScoringPeriod": [
+          "int"
+        ],
+        "$.status.previousSeasons": [
+          "list"
+        ],
+        "$.status.previousSeasons[]": [
+          "int"
+        ],
+        "$.status.standingsUpdateDate": [
+          "int"
+        ],
+        "$.status.teamsJoined": [
+          "int"
+        ],
+        "$.status.transactionScoringPeriod": [
+          "int"
+        ],
+        "$.status.waiverLastExecutionDate": [
+          "int"
+        ],
+        "$.status.waiverProcessStatus": [
+          "dict"
+        ],
+        "$.status.waiverProcessStatus.{timestamp}": [
+          "int"
+        ],
+        "$.teams": [
+          "list"
+        ],
+        "$.teams[]": [
+          "dict"
+        ],
+        "$.teams[].abbrev": [
+          "str"
+        ],
+        "$.teams[].divisionId": [
+          "int"
+        ],
+        "$.teams[].id": [
+          "int"
+        ],
+        "$.teams[].logo": [
+          "str"
+        ],
+        "$.teams[].name": [
+          "str"
+        ],
+        "$.teams[].rankCalculatedFinal": [
+          "int"
+        ],
+        "$.teams[].record": [
+          "dict"
+        ],
+        "$.teams[].record.overall": [
+          "dict"
+        ],
+        "$.teams[].record.overall.losses": [
+          "int"
+        ],
+        "$.teams[].record.overall.ties": [
+          "int"
+        ],
+        "$.teams[].record.overall.wins": [
+          "int"
+        ],
+        "$.teams[].roster": [
+          "dict"
+        ],
+        "$.teams[].roster.appliedStatTotal": [
+          "float"
+        ],
+        "$.teams[].roster.entries": [
+          "list"
+        ],
+        "$.teams[].roster.entries[]": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].acquisitionDate": [
+          "NoneType"
+        ],
+        "$.teams[].roster.entries[].acquisitionType": [
+          "NoneType"
+        ],
+        "$.teams[].roster.entries[].injuryStatus": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].lineupSlotId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].pendingTransactionIds": [
+          "NoneType"
+        ],
+        "$.teams[].roster.entries[].playerId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.appliedStatTotal": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.id": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.keeperValue": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.keeperValueFuture": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.lineupLocked": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.onTeamId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.active": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.defaultPositionId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.auctionValue": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.published": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.rank": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.rankSourceId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.rankType": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.ELIMINATION.slotId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.auctionValue": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.published": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.rank": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.rankSourceId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.rankType": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.PPR.slotId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.auctionValue": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.published": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.rank": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.rankSourceId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.rankType": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.STANDARD.slotId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.auctionValue": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.published": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.rank": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.rankSourceId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.rankType": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.draftRanksByRankType.SUPERFLEX.slotId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.droppable": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.eligibleSlots": [
+          "list"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.eligibleSlots[]": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.firstName": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.fullName": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.id": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.injured": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.injuryStatus": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.jersey": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.lastName": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.lastNewsDate": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.lastVideoDate": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.outlooks": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.outlooks.outlooksByWeek": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.outlooks.outlooksByWeek.{id}": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.ownership": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.ownership.auctionValueAverage": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.ownership.averageDraftPosition": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.ownership.percentChange": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.ownership.percentOwned": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.ownership.percentStarted": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.proTeamId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}": [
+          "list"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[]": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[].auctionValue": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[].averageRank": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[].published": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[].rank": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[].rankSourceId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[].rankType": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.rankings.{id}[].slotId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.seasonOutlook": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats": [
+          "list"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[]": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedAverage": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedStats.{id}": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedTotal": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].appliedTotalCeiling": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].externalId": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].id": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].lastUpdateInfo": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].proTeamId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].scoringPeriodId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].seasonId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].statSourceId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].statSplitTypeId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].stats.{id}": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.stats[].variance.{id}": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.player.universeId": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.ratings": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.ratings.{id}": [
+          "dict"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.ratings.{id}.positionalRanking": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.ratings.{id}.totalRanking": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.ratings.{id}.totalRating": [
+          "float"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.rosterLocked": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.status": [
+          "str"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.tradeLocked": [
+          "bool"
+        ],
+        "$.teams[].roster.entries[].playerPoolEntry.waiverProcessDate": [
+          "int"
+        ],
+        "$.teams[].roster.entries[].status": [
+          "str"
+        ],
+        "$.teams[].roster.tradeReservedEntries": [
+          "int"
+        ]
+      }
+    },
+    "transactions": {
+      "name": "Transactions",
+      "request": "GET {BASE}/seasons/{season}/segments/0/leagues/{leagueId}?view=mTransactions2&scoringPeriodId={week}",
+      "purpose": "Draft picks, adds, drops, waivers, trades and lineup moves processed in that scoring period.",
+      "paths": {
+        "$": [
+          "dict"
+        ],
+        "$.draftDetail": [
+          "dict"
+        ],
+        "$.draftDetail.drafted": [
+          "bool"
+        ],
+        "$.draftDetail.inProgress": [
+          "bool"
+        ],
+        "$.gameId": [
+          "int"
+        ],
+        "$.id": [
+          "int"
+        ],
+        "$.scoringPeriodId": [
+          "int"
+        ],
+        "$.seasonId": [
+          "int"
+        ],
+        "$.segmentId": [
+          "int"
+        ],
+        "$.status": [
+          "dict"
+        ],
+        "$.status.activatedDate": [
+          "int"
+        ],
+        "$.status.createdAsLeagueType": [
+          "int"
+        ],
+        "$.status.currentLeagueType": [
+          "int"
+        ],
+        "$.status.currentMatchupPeriod": [
+          "int"
+        ],
+        "$.status.finalScoringPeriod": [
+          "int"
+        ],
+        "$.status.firstScoringPeriod": [
+          "int"
+        ],
+        "$.status.isActive": [
+          "bool"
+        ],
+        "$.status.isExpired": [
+          "bool"
+        ],
+        "$.status.isFull": [
+          "bool"
+        ],
+        "$.status.isPlayoffMatchupEdited": [
+          "bool"
+        ],
+        "$.status.isToBeDeleted": [
+          "bool"
+        ],
+        "$.status.isViewable": [
+          "bool"
+        ],
+        "$.status.isWaiverOrderEdited": [
+          "bool"
+        ],
+        "$.status.lastUpdateInfo": [
+          "dict"
+        ],
+        "$.status.lastUpdateInfo.clientAddress": [
+          "NoneType"
+        ],
+        "$.status.lastUpdateInfo.platform": [
+          "str"
+        ],
+        "$.status.lastUpdateInfo.source": [
+          "str"
+        ],
+        "$.status.latestScoringPeriod": [
+          "int"
+        ],
+        "$.status.previousSeasons": [
+          "list"
+        ],
+        "$.status.previousSeasons[]": [
+          "int"
+        ],
+        "$.status.standingsUpdateDate": [
+          "int"
+        ],
+        "$.status.teamsJoined": [
+          "int"
+        ],
+        "$.status.transactionScoringPeriod": [
+          "int"
+        ],
+        "$.status.waiverLastExecutionDate": [
+          "int"
+        ],
+        "$.status.waiverProcessStatus": [
+          "dict"
+        ],
+        "$.status.waiverProcessStatus.{timestamp}": [
+          "int"
+        ],
+        "$.transactions": [
+          "list"
+        ],
+        "$.transactions[]": [
+          "dict"
+        ],
+        "$.transactions[].bidAmount": [
+          "int"
+        ],
+        "$.transactions[].executionType": [
+          "str"
+        ],
+        "$.transactions[].id": [
+          "str"
+        ],
+        "$.transactions[].isActingAsTeamOwner": [
+          "bool"
+        ],
+        "$.transactions[].isLeagueManager": [
+          "bool"
+        ],
+        "$.transactions[].isPending": [
+          "bool"
+        ],
+        "$.transactions[].items": [
+          "list"
+        ],
+        "$.transactions[].items[]": [
+          "dict"
+        ],
+        "$.transactions[].items[].fromLineupSlotId": [
+          "int"
+        ],
+        "$.transactions[].items[].fromTeamId": [
+          "int"
+        ],
+        "$.transactions[].items[].isKeeper": [
+          "bool"
+        ],
+        "$.transactions[].items[].overallPickNumber": [
+          "int"
+        ],
+        "$.transactions[].items[].playerId": [
+          "int"
+        ],
+        "$.transactions[].items[].toLineupSlotId": [
+          "int"
+        ],
+        "$.transactions[].items[].toTeamId": [
+          "int"
+        ],
+        "$.transactions[].items[].type": [
+          "str"
+        ],
+        "$.transactions[].memberId": [
+          "str"
+        ],
+        "$.transactions[].processDate": [
+          "int"
+        ],
+        "$.transactions[].proposedDate": [
+          "int"
+        ],
+        "$.transactions[].rating": [
+          "int"
+        ],
+        "$.transactions[].relatedTransactionId": [
+          "str"
+        ],
+        "$.transactions[].scoringPeriodId": [
+          "int"
+        ],
+        "$.transactions[].status": [
+          "str"
+        ],
+        "$.transactions[].teamId": [
+          "int"
+        ],
+        "$.transactions[].type": [
+          "str"
+        ]
+      }
+    },
+    "player_info": {
+      "name": "Player info",
+      "request": "GET {BASE}/seasons/{season}/segments/0/leagues/{leagueId}?view=kona_player_info  + header X-Fantasy-Filter",
+      "purpose": "Player names/positions/team for player IDs (used to label transaction players).",
+      "paths": {
+        "$": [
+          "dict"
+        ],
+        "$.players": [
+          "list"
+        ],
+        "$.players[]": [
+          "dict"
+        ],
+        "$.players[].draftAuctionValue": [
+          "int"
+        ],
+        "$.players[].droppedByEliminatedTeam": [
+          "bool"
+        ],
+        "$.players[].id": [
+          "int"
+        ],
+        "$.players[].keeperValue": [
+          "int"
+        ],
+        "$.players[].keeperValueFuture": [
+          "int"
+        ],
+        "$.players[].lineupLocked": [
+          "bool"
+        ],
+        "$.players[].onTeamId": [
+          "int"
+        ],
+        "$.players[].player": [
+          "dict"
+        ],
+        "$.players[].player.active": [
+          "bool"
+        ],
+        "$.players[].player.defaultPositionId": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType": [
+          "dict"
+        ],
+        "$.players[].player.draftRanksByRankType.ELIMINATION": [
+          "dict"
+        ],
+        "$.players[].player.draftRanksByRankType.ELIMINATION.auctionValue": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType.ELIMINATION.published": [
+          "bool"
+        ],
+        "$.players[].player.draftRanksByRankType.ELIMINATION.rank": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType.ELIMINATION.rankSourceId": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType.ELIMINATION.rankType": [
+          "str"
+        ],
+        "$.players[].player.draftRanksByRankType.ELIMINATION.slotId": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType.PPR": [
+          "dict"
+        ],
+        "$.players[].player.draftRanksByRankType.PPR.auctionValue": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType.PPR.published": [
+          "bool"
+        ],
+        "$.players[].player.draftRanksByRankType.PPR.rank": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType.PPR.rankSourceId": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType.PPR.rankType": [
+          "str"
+        ],
+        "$.players[].player.draftRanksByRankType.PPR.slotId": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType.STANDARD": [
+          "dict"
+        ],
+        "$.players[].player.draftRanksByRankType.STANDARD.auctionValue": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType.STANDARD.published": [
+          "bool"
+        ],
+        "$.players[].player.draftRanksByRankType.STANDARD.rank": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType.STANDARD.rankSourceId": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType.STANDARD.rankType": [
+          "str"
+        ],
+        "$.players[].player.draftRanksByRankType.STANDARD.slotId": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType.SUPERFLEX": [
+          "dict"
+        ],
+        "$.players[].player.draftRanksByRankType.SUPERFLEX.auctionValue": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType.SUPERFLEX.published": [
+          "bool"
+        ],
+        "$.players[].player.draftRanksByRankType.SUPERFLEX.rank": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType.SUPERFLEX.rankSourceId": [
+          "int"
+        ],
+        "$.players[].player.draftRanksByRankType.SUPERFLEX.rankType": [
+          "str"
+        ],
+        "$.players[].player.draftRanksByRankType.SUPERFLEX.slotId": [
+          "int"
+        ],
+        "$.players[].player.droppable": [
+          "bool"
+        ],
+        "$.players[].player.eligibleSlots": [
+          "list"
+        ],
+        "$.players[].player.eligibleSlots[]": [
+          "int"
+        ],
+        "$.players[].player.firstName": [
+          "str"
+        ],
+        "$.players[].player.fullName": [
+          "str"
+        ],
+        "$.players[].player.id": [
+          "int"
+        ],
+        "$.players[].player.injured": [
+          "bool"
+        ],
+        "$.players[].player.injuryStatus": [
+          "str"
+        ],
+        "$.players[].player.jersey": [
+          "str"
+        ],
+        "$.players[].player.lastName": [
+          "str"
+        ],
+        "$.players[].player.lastNewsDate": [
+          "int"
+        ],
+        "$.players[].player.lastVideoDate": [
+          "int"
+        ],
+        "$.players[].player.outlooks": [
+          "dict"
+        ],
+        "$.players[].player.outlooks.outlooksByWeek": [
+          "dict"
+        ],
+        "$.players[].player.outlooks.outlooksByWeek.{id}": [
+          "str"
+        ],
+        "$.players[].player.ownership": [
+          "dict"
+        ],
+        "$.players[].player.ownership.activityLevel": [
+          "NoneType"
+        ],
+        "$.players[].player.ownership.auctionValueAverage": [
+          "float"
+        ],
+        "$.players[].player.ownership.auctionValueAverageChange": [
+          "float"
+        ],
+        "$.players[].player.ownership.averageDraftPosition": [
+          "float"
+        ],
+        "$.players[].player.ownership.averageDraftPositionPercentChange": [
+          "float"
+        ],
+        "$.players[].player.ownership.date": [
+          "int"
+        ],
+        "$.players[].player.ownership.leagueType": [
+          "int"
+        ],
+        "$.players[].player.ownership.percentChange": [
+          "float"
+        ],
+        "$.players[].player.ownership.percentOwned": [
+          "float"
+        ],
+        "$.players[].player.ownership.percentStarted": [
+          "float"
+        ],
+        "$.players[].player.proTeamId": [
+          "int"
+        ],
+        "$.players[].player.rankings": [
+          "dict"
+        ],
+        "$.players[].player.rankings.{id}": [
+          "list"
+        ],
+        "$.players[].player.rankings.{id}[]": [
+          "dict"
+        ],
+        "$.players[].player.rankings.{id}[].auctionValue": [
+          "int"
+        ],
+        "$.players[].player.rankings.{id}[].averageRank": [
+          "float"
+        ],
+        "$.players[].player.rankings.{id}[].published": [
+          "bool"
+        ],
+        "$.players[].player.rankings.{id}[].rank": [
+          "int"
+        ],
+        "$.players[].player.rankings.{id}[].rankSourceId": [
+          "int"
+        ],
+        "$.players[].player.rankings.{id}[].rankType": [
+          "str"
+        ],
+        "$.players[].player.rankings.{id}[].slotId": [
+          "int"
+        ],
+        "$.players[].player.seasonOutlook": [
+          "str"
+        ],
+        "$.players[].player.stats": [
+          "list"
+        ],
+        "$.players[].player.stats[]": [
+          "dict"
+        ],
+        "$.players[].player.stats[].appliedAverage": [
+          "float"
+        ],
+        "$.players[].player.stats[].appliedTotal": [
+          "float"
+        ],
+        "$.players[].player.stats[].externalId": [
+          "str"
+        ],
+        "$.players[].player.stats[].id": [
+          "str"
+        ],
+        "$.players[].player.stats[].proTeamId": [
+          "int"
+        ],
+        "$.players[].player.stats[].scoringPeriodId": [
+          "int"
+        ],
+        "$.players[].player.stats[].seasonId": [
+          "int"
+        ],
+        "$.players[].player.stats[].statSourceId": [
+          "int"
+        ],
+        "$.players[].player.stats[].statSplitTypeId": [
+          "int"
+        ],
+        "$.players[].player.stats[].stats": [
+          "dict"
+        ],
+        "$.players[].player.stats[].stats.{id}": [
+          "float"
+        ],
+        "$.players[].ratings": [
+          "dict"
+        ],
+        "$.players[].ratings.{id}": [
+          "dict"
+        ],
+        "$.players[].ratings.{id}.positionalRanking": [
+          "int"
+        ],
+        "$.players[].ratings.{id}.totalRanking": [
+          "int"
+        ],
+        "$.players[].ratings.{id}.totalRating": [
+          "float"
+        ],
+        "$.players[].rosterLocked": [
+          "bool"
+        ],
+        "$.players[].status": [
+          "str"
+        ],
+        "$.players[].tradeLocked": [
+          "bool"
+        ],
+        "$.positionAgainstOpponent": [
+          "dict"
+        ],
+        "$.positionAgainstOpponent.positionalRatings": [
+          "dict"
+        ],
+        "$.positionAgainstOpponent.positionalRatings.{id}": [
+          "dict"
+        ],
+        "$.positionAgainstOpponent.positionalRatings.{id}.average": [
+          "float"
+        ],
+        "$.positionAgainstOpponent.positionalRatings.{id}.ratingsByOpponent": [
+          "dict"
+        ],
+        "$.positionAgainstOpponent.positionalRatings.{id}.ratingsByOpponent.{id}": [
+          "dict"
+        ],
+        "$.positionAgainstOpponent.positionalRatings.{id}.ratingsByOpponent.{id}.average": [
+          "float"
+        ],
+        "$.positionAgainstOpponent.positionalRatings.{id}.ratingsByOpponent.{id}.rank": [
+          "int"
+        ]
+      }
+    },
+    "pro_team_schedules": {
+      "name": "NFL teams & schedule",
+      "request": "GET {BASE}/seasons/{season}?view=proTeamSchedules_wl",
+      "purpose": "NFL teams, bye weeks, NFL games by scoring week, and ESPN enum name lists (`typeNames`).",
+      "paths": {
+        "$": [
+          "dict"
+        ],
+        "$.display": [
+          "bool"
+        ],
+        "$.settings": [
+          "dict"
+        ],
+        "$.settings.defaultDraftPosition": [
+          "int"
+        ],
+        "$.settings.draftLobbyMinimumLeagueCount": [
+          "int"
+        ],
+        "$.settings.gameNotificationSettings": [
+          "dict"
+        ],
+        "$.settings.gameNotificationSettings.availabilityNotificationsEnabled": [
+          "bool"
+        ],
+        "$.settings.gameNotificationSettings.draftNotificationsEnabled": [
+          "bool"
+        ],
+        "$.settings.gameNotificationSettings.injuryNotificationsEnabled": [
+          "bool"
+        ],
+        "$.settings.gameNotificationSettings.lineupNotificationsEnabled": [
+          "bool"
+        ],
+        "$.settings.gameNotificationSettings.positionEligibilityNotificationsEnabled": [
+          "bool"
+        ],
+        "$.settings.gameNotificationSettings.rosterNewsNotificationsEnabled": [
+          "bool"
+        ],
+        "$.settings.gameNotificationSettings.startBenchNotificationsEnabled": [
+          "bool"
+        ],
+        "$.settings.gameNotificationSettings.tradeNotificationsEnabled": [
+          "bool"
+        ],
+        "$.settings.gated": [
+          "bool"
+        ],
+        "$.settings.playerOwnershipSettings": [
+          "dict"
+        ],
+        "$.settings.playerOwnershipSettings.firstGameDate": [
+          "int"
+        ],
+        "$.settings.playerOwnershipSettings.lastGameDate": [
+          "int"
+        ],
+        "$.settings.playerOwnershipSettings.startDate": [
+          "int"
+        ],
+        "$.settings.proTeams": [
+          "list"
+        ],
+        "$.settings.proTeams[]": [
+          "dict"
+        ],
+        "$.settings.proTeams[].abbrev": [
+          "str"
+        ],
+        "$.settings.proTeams[].byeWeek": [
+          "int"
+        ],
+        "$.settings.proTeams[].id": [
+          "int"
+        ],
+        "$.settings.proTeams[].location": [
+          "str"
+        ],
+        "$.settings.proTeams[].name": [
+          "str"
+        ],
+        "$.settings.proTeams[].proGamesByScoringPeriod": [
+          "dict"
+        ],
+        "$.settings.proTeams[].proGamesByScoringPeriod.{id}": [
+          "list"
+        ],
+        "$.settings.proTeams[].proGamesByScoringPeriod.{id}[]": [
+          "dict"
+        ],
+        "$.settings.proTeams[].proGamesByScoringPeriod.{id}[].awayProTeamId": [
+          "int"
+        ],
+        "$.settings.proTeams[].proGamesByScoringPeriod.{id}[].date": [
+          "int"
+        ],
+        "$.settings.proTeams[].proGamesByScoringPeriod.{id}[].homeProTeamId": [
+          "int"
+        ],
+        "$.settings.proTeams[].proGamesByScoringPeriod.{id}[].id": [
+          "int"
+        ],
+        "$.settings.proTeams[].proGamesByScoringPeriod.{id}[].scoringPeriodId": [
+          "int"
+        ],
+        "$.settings.proTeams[].proGamesByScoringPeriod.{id}[].startTimeTBD": [
+          "bool"
+        ],
+        "$.settings.proTeams[].proGamesByScoringPeriod.{id}[].statsOfficial": [
+          "bool"
+        ],
+        "$.settings.proTeams[].proGamesByScoringPeriod.{id}[].validForLocking": [
+          "bool"
+        ],
+        "$.settings.proTeams[].teamPlayersByPosition": [
+          "dict"
+        ],
+        "$.settings.proTeams[].teamPlayersByPosition.{id}": [
+          "int"
+        ],
+        "$.settings.proTeams[].universeId": [
+          "int"
+        ],
+        "$.settings.readOnly": [
+          "bool"
+        ],
+        "$.settings.statIdToOverridePosition": [
+          "dict"
+        ],
+        "$.settings.statIdToOverridePosition.{id}": [
+          "int"
+        ],
+        "$.settings.teamActivityEnabled": [
+          "bool"
+        ],
+        "$.settings.typeNames": [
+          "dict"
+        ],
+        "$.settings.typeNames.acquisitionTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.acquisitionTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.draftOrderTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.draftOrderTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.draftTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.draftTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.executionTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.executionTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.injuryStatusTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.injuryStatusTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.inviteTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.inviteTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.keeperOrderTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.keeperOrderTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.leagueSubTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.leagueSubTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.locktimeTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.locktimeTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.logoTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.logoTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.matchupTieRuleTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.matchupTieRuleTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.messageTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.messageTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.moveTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.moveTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.notificationTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.notificationTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.periodTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.periodTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.playerOwnershipActivityLevels": [
+          "list"
+        ],
+        "$.settings.typeNames.playerOwnershipActivityLevels[]": [
+          "str"
+        ],
+        "$.settings.typeNames.playerStatusTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.playerStatusTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.playoffTierTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.playoffTierTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.pollTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.pollTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.rankTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.rankTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.recordSeedingRuleTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.recordSeedingRuleTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.restrictionTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.restrictionTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.resultTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.resultTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.rosterInjuryStatusTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.rosterInjuryStatusTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.rosterStatusTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.rosterStatusTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.scoringTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.scoringTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.topicTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.topicTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.tradeBlockStatusTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.tradeBlockStatusTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.transactionStatusTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.transactionStatusTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.transactionTeamActionTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.transactionTeamActionTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.transactionTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.transactionTypes[]": [
+          "str"
+        ],
+        "$.settings.typeNames.winnerTypes": [
+          "list"
+        ],
+        "$.settings.typeNames.winnerTypes[]": [
+          "str"
+        ]
+      }
+    }
+  },
+  "lookups": {
+    "position_ids": {
+      "0": "Unknown",
+      "1": "QB",
+      "2": "RB",
+      "3": "WR",
+      "4": "TE",
+      "5": "K",
+      "16": "D/ST"
+    },
+    "lineup_slot_ids": {
+      "0": "QB",
+      "1": "TQB",
+      "2": "RB",
+      "3": "RB/WR",
+      "4": "WR",
+      "5": "WR/TE",
+      "6": "TE",
+      "7": "OP",
+      "8": "DT",
+      "9": "DE",
+      "10": "LB",
+      "11": "DL",
+      "12": "CB",
+      "13": "S",
+      "14": "DB",
+      "15": "DP",
+      "16": "D/ST",
+      "17": "K",
+      "18": "P",
+      "19": "HC",
+      "20": "Bench",
+      "21": "IR",
+      "22": "Unknown",
+      "23": "FLEX",
+      "24": "EDR"
+    },
+    "stat_source_ids": {
+      "0": "actual",
+      "1": "projected"
+    },
+    "stat_split_type_ids": {
+      "0": "season",
+      "1": "week",
+      "2": "rest_of_season"
+    },
+    "common_stat_ids": {
+      "3": "Passing yards",
+      "4": "Passing TDs",
+      "19": "2-pt pass",
+      "20": "Interceptions thrown",
+      "24": "Rushing yards",
+      "25": "Rushing TDs",
+      "26": "2-pt rush",
+      "42": "Receiving yards",
+      "43": "Receiving TDs",
+      "44": "2-pt receiving",
+      "53": "Receptions (PPR)",
+      "58": "Targets",
+      "72": "Fumbles lost",
+      "101": "Kickoff return TD",
+      "102": "Punt return TD",
+      "120": "D/ST points allowed"
+    }
+  },
+  "enumerations": {
+    "acquisitionTypes": [
+      "FREEAGENCY",
+      "WAIVERS_TRADITIONAL",
+      "WAIVERS_CONTINUOUS"
+    ],
+    "draftOrderTypes": [
+      "MANUAL",
+      "DRAFT_START"
+    ],
+    "draftTypes": [
+      "OFFLINE",
+      "SNAKE",
+      "AUTOPICK",
+      "SNAIL",
+      "AUCTION",
+      "LINEAR"
+    ],
+    "executionTypes": [
+      "EXECUTE",
+      "CANCEL",
+      "PROCESS",
+      "ANALYZE"
+    ],
+    "injuryStatusTypes": [
+      "ACTIVE",
+      "PROBABLE",
+      "QUESTIONABLE",
+      "DOUBTFUL",
+      "OUT",
+      "INJURY_RESERVE",
+      "DAY_TO_DAY",
+      "FIFTEEN_DAY_DL",
+      "SIXTY_DAY_DL",
+      "SEVEN_DAY_DL",
+      "TEN_DAY_DL",
+      "BEREAVEMENT",
+      "PATERNITY",
+      "SUSPENSION",
+      "RESERVE_RETIRED"
+    ],
+    "inviteTypes": [
+      "EMAIL",
+      "FACEBOOK",
+      "TWITTER",
+      "TEXT_MESSAGE",
+      "LEAGUE_DIRECTORY",
+      "TRANSITION",
+      "LEAGUE_CREATION",
+      "LIVE_DRAFT_LOBBY",
+      "EMAIL_NONTARGETED",
+      "COPY_TO_CLIPBOARD",
+      "CLONE_LEAGUE",
+      "MEMBER"
+    ],
+    "keeperOrderTypes": [
+      "TRADITIONAL",
+      "END_OF_DRAFT",
+      "SELECTED_ROUND",
+      "MANUAL"
+    ],
+    "leagueSubTypes": [
+      "NONE",
+      "DRAFT_LOBBY",
+      "MOCKDRAFT_LOBBY",
+      "CUSTOM_MOCK"
+    ],
+    "locktimeTypes": [
+      "INDIVIDUAL_GAME",
+      "FIRSTGAME_SCORINGPERIOD"
+    ],
+    "logoTypes": [
+      "VECTOR",
+      "CUSTOM",
+      "CUSTOM_VALID",
+      "CUSTOM_UPLOAD"
+    ],
+    "matchupTieRuleTypes": [
+      "NONE",
+      "HOME_TEAM_WINS",
+      "SLOT_POINTS",
+      "STAT_POINTS",
+      "HIGHEST_PLAYOFF_SEED"
+    ],
+    "messageTypes": [
+      "CUSTOM",
+      "ACQUISITION_SETTINGS_LIMIT_CHANGE",
+      "ACQUISITION_SETTINGS_MATCHUP_LIMITS_CHANGE",
+      "ACQUISITION_SETTINGS_MIN_BID_CHANGE",
+      "ACQUISITION_SETTINGS_TYPE_CHANGE",
+      "ACQUISITION_SETTINGS_WAIVER_HOURS_CHANGE",
+      "DIVISION_ADD",
+      "DIVISION_MODIFY",
+      "DIVISION_REMOVE",
+      "DIVISIONS_UPDATE",
+      "DRAFT_SETTINGS_CURRENT_KEEPER_CHANGE",
+      "DRAFT_SETTINGS_CURRENT_KEEPER_DATE_CHANGE",
+      "DRAFT_SETTINGS_DATE_CHANGE",
+      "DRAFT_SETTINGS_FUTURE_KEEPER_CHANGE",
+      "DRAFT_SETTINGS_FUTURE_KEEPER_DATE_CHANGE",
+      "DRAFT_SETTINGS_ORDER_CHANGE",
+      "DRAFT_SETTINGS_ORDERTYPE_CHANGE",
+      "DRAFT_SETTINGS_TIME_PER_SELECTION_CHANGE",
+      "DRAFT_SETTINGS_TRADING_CHANGE",
+      "DRAFT_SETTINGS_TYPE_CHANGE",
+      "DRAFT_STATUS_DRAFT_COMPLETE",
+      "DRAFT_STATUS_IN_PROGRESS_CHANGE",
+      "DRAFT_STATUS_RESET",
+      "FINANCE_SETTINGS_FEE_CHANGE",
+      "INVITE",
+      "LEAGUE_CREATE",
+      "LEAGUE_DELETE",
+      "LEAGUE_UNDELETE",
+      "MEMBER_ADD_LM",
+      "MEMBER_LEAVE",
+      "MEMBER_REMOVE_LM",
+      "NOTIFICATION_SETTING_TOGGLE",
+      "ROSTER_SETTINGS_LINEUP_LOCKTIME_CHANGE",
+      "ROSTER_SETTINGS_LOCKTIME_CHANGE",
+      "ROSTER_SETTINGS_POSITION_CHANGE",
+      "ROSTER_SETTINGS_SLOT_STATLIMIT_CHANGE",
+      "ROSTER_SETTINGS_SLOTCOUNT_CHANGE",
+      "ROSTER_SETTINGS_IS_USING_UNDROPPABLES",
+      "ROSTER_SETTINGS_UNIVERSE_CHANGE",
+      "SCHEDULE_MODIFY",
+      "SCHEDULE_RESET",
+      "SCHEDULE_SETTINGS_PLAYOFF_MATCHUP_LENGTH_CHANGE",
+      "SCHEDULE_SETTINGS_PLAYOFF_TEAM_COUNT_CHANGE",
+      "SCHEDULE_SETTINGS_PLAYOFF_TIE_RULE_CHANGE",
+      "SCHEDULE_SETTINGS_REG_MATCHUP_PERIOD_COUNT_CHANGE",
+      "SCORING_SETTING_HOME_TEAM_BONUS_CHANGE",
+      "SCORING_SETTING_ITEM_ADD",
+      "SCORING_SETTING_ITEM_CHANGE",
+      "SCORING_SETTING_ITEM_MODIFY",
+      "SCORING_SETTING_ITEM_REMOVE",
+      "SCORING_SETTING_TIE_RULE_CHANGE",
+      "SCORING_SETTING_TYPE_CHANGE",
+      "SETTINGS_CUSTOMIZABLE_CHANGE",
+      "SETTINGS_LEAGUE_TYPE_CHANGE",
+      "SETTINGS_MAKE_PRIVATE",
+      "SETTINGS_MAKE_PUBLIC",
+      "SETTINGS_MOTTO_CHANGE",
+      "SETTINGS_NAME_CHANGE",
+      "SETTINGS_PUBLIC_CHANGE",
+      "SETTINGS_RESTRICTION_CHANGE",
+      "SETTINGS_SIZE_CHANGE",
+      "STATUS_ACTIVATE",
+      "STATUS_FIRST_SCORING_PERIOD_CHANGE",
+      "TEAM_ABBREV_CHANGE",
+      "TEAM_DIVISION_CHANGE",
+      "TEAM_NAME_CHANGE",
+      "TEAM_OWNER_DELETE",
+      "TEAM_OWNER_JOIN",
+      "TEAM_TRAN_COUNTER_CHANGE",
+      "TEAM_UPDATE",
+      "TEAM_WAIVER_ORDER_CHANGE",
+      "TEAMS_ADD",
+      "TEAMS_JOINED_COUNT_CHANGE",
+      "TEAMS_REMOVE",
+      "TRADE_SETTINGS",
+      "TRADE_SETTINGS_DEADLINE_CHANGE",
+      "TRADE_SETTINGS_LIMIT_CHANGE",
+      "TRADE_SETTINGS_REVISION_HOURS_CHANGE",
+      "TRADE_SETTINGS_VOTES_REQ_CHANGE",
+      "TRANSACTION_FREEAGENT_ADD",
+      "TRANSACTION_FREEAGENT_DROP",
+      "TRANSACTION_WAIVER_ADD",
+      "TRANSACTION_WAIVER_DROP",
+      "TRANSACTION_TRADE_ACCEPT",
+      "TRANSACTION_TRADE_DECLINE",
+      "TRANSACTION_TRADE_PROPOSAL",
+      "TRANSACTION_TRADE_UPHOLD",
+      "TRANSACTION_TRADE_VETO",
+      "TRANSACTION_TRADE_PROCESSED",
+      "TRANSACTION_ROSTER_LINEUP",
+      "TRANSACTION_DRAFT",
+      "TRANSACTION_DRAFT_TRADE",
+      "TRANSACTION_FAILED_POSITIONLIMIT",
+      "TRANSACTION_FAILED_TRADELOCK",
+      "TRANSACTION_FAILED_NOTCLEAREDWAIVERS",
+      "TRANSACTION_FAILED_ROSTERLOCK",
+      "TRANSACTION_FAILED_LINEUPLOCK",
+      "TRANSACTION_FAILED_TRADELIMIT",
+      "TRANSACTION_FAILED_ACQUISITIONLIMIT",
+      "TRANSACTION_FAILED_SLOTLIMIT",
+      "TRANSACTION_FAILED_INELIGIBLESLOT",
+      "TRANSACTION_FAILED_IRSLOT",
+      "TRANSACTION_FAILED_ROSTERLIMIT",
+      "TRANSACTION_FAILED_INVALIDPLAYERSOURCE",
+      "TRANSACTION_FAILED_TRANSVALIDATIONFAILED",
+      "TRANSACTION_FAILED_NOPERMISSION",
+      "TRANSACTION_FAILED_INVALIDROSTER",
+      "TRANSACTION_FAILED_CANCELTRANSACTION",
+      "TRANSACTION_FAILED_CANCELACCEPTEDTRADE",
+      "TRANSACTION_FAILED_UNDROPPABLEPLAYER",
+      "TRANSACTION_FAILED_BADUNIVERSE",
+      "TRANSACTION_FAILED_PLAYERALREADYDROPPED",
+      "TRANSACTION_FAILED_TRADEPLAYERTOIR",
+      "TRANSACTION_FAILED_DROPRESERVEDPLAYER",
+      "TRANSACTION_FAILED_MATCHUPACQUISITIONLIMIT",
+      "TRANSACTION_FAILED_AUCTIONBUDGETEXCEEDED",
+      "TRANSACTION_FAILED_PLAYERNOTONROSTER",
+      "TRANSACTION_FAILED_MINIMUMBID",
+      "TRANSACTION_FAILED_INVALID_FORMAT",
+      "SCHEDULE_SETTINGS_PLAYOFF_SEEDING_RULE_CHANGE",
+      "ACQUISITION_SETTINGS_WAIVER_ORDER_RESET_ENABLED",
+      "ACQUISITION_SETTINGS_WAIVER_ORDER_RESET_DISABLED",
+      "ROSTER_SETTINGS_NOT_USING_UNDROPPABLES",
+      "STATUS_COMPLETE_LEAGUE_SETUP",
+      "TEAM_OWNER_LEAVE",
+      "TRANSACTION_TRADE_ACCEPT_TRADE",
+      "TRANSACTION_TRADE_ACCEPT_DROP",
+      "TRANSACTION_TRADE_ACCEPT_DRAFT_TRADE",
+      "TRANSACTION_TRADE_DECLINE_TRADE",
+      "TRANSACTION_TRADE_DECLINE_DROP",
+      "TRANSACTION_TRADE_DECLINE_DRAFT_TRADE",
+      "TRANSACTION_TRADE_PROPOSAL_TRADE",
+      "TRANSACTION_TRADE_PROPOSAL_DROP",
+      "TRANSACTION_TRADE_PROPOSAL_DRAFT_TRADE",
+      "TRANSACTION_TRADE_UPHOLD_TRADE",
+      "TRANSACTION_TRADE_UPHOLD_DROP",
+      "TRANSACTION_TRADE_UPHOLD_DRAFT_TRADE",
+      "TRANSACTION_TRADE_VETO_TRADE",
+      "TRANSACTION_TRADE_VETO_DROP",
+      "TRANSACTION_TRADE_VETO_DRAFT_TRADE",
+      "TRANSACTION_ROSTER_DROP",
+      "TRANSACTION_TRADE_VETO_LM",
+      "TRANSACTION_TRADE_VETO_LM_TRADE",
+      "TRANSACTION_TRADE_VETO_LM_DROP",
+      "TRANSACTION_TRADE_VETO_LM_DRAFT_TRADE",
+      "TRANSACTION_TRADE_PROCESSED_TRADE",
+      "TRANSACTION_TRADE_PROCESSED_DROP",
+      "TRANSACTION_TRADE_PROCESSED_DRAFT_TRADE",
+      "SCHEDULE_MATCHUP_ADJUSTMENT_CHANGE",
+      "SCORING_SETTING_RANKTYPE_CHANGE",
+      "TRANSACTION_TRADE_EXPIRED",
+      "SCHEDULE_SETTINGS_FINAL_SCORING_PERIOD_CHANGE",
+      "TRANSACTION_TRADE_CANCEL",
+      "TEAM_PLAYER_TRADE_AVAILABILITY",
+      "DRAFT_STARTING_SOON",
+      "TEAM_CPU_ENABLED",
+      "TEAM_CPU_DISABLED",
+      "TEAM_MANUAL_ENABLED",
+      "TEAM_MANUAL_DISABLED",
+      "SCORING_SETTING_SCORING_ENHANCEMENT_CHANGE",
+      "STICKER",
+      "GIF",
+      "SCORING_SETTING_ITEM_MODIFY_POSITION_OVERRIDE",
+      "SCORING_SETTING_ITEM_ADD_POSITION_OVERRIDE",
+      "SCORING_SETTING_ITEM_REMOVE_POSITION_OVERRIDE",
+      "AUTOMATED_CHAT_ADD",
+      "AUTOMATED_CHAT_DROP",
+      "AUTOMATED_CHAT_ADD_DROP",
+      "AUTOMATED_CHAT_WEEKLY_TOP_PLAYERS",
+      "AUTOMATED_CHAT_WEEKLY_BEST_TEAM",
+      "AUTOMATED_CHAT_WEEKLY_WORST_TEAM",
+      "AUTOMATED_CHAT_SIMPLE_TEXT",
+      "AUTOMATED_CHAT_TRADE_PROPOSAL",
+      "AUTOMATED_CHAT_TRADE_ACCEPT",
+      "AUTOMATED_CHAT_WAIVERS",
+      "SCHEDULE_SETTINGS_PLAYOFF_RESEED_CHANGE",
+      "LEAGUE_TRANSITION_PREVIOUS_SEASON",
+      "SCHEDULE_SETTINGS_VARIABLE_PLAYOFF_MATCHUP_LENGTH_CHANGE",
+      "SCHEDULE_SETTINGS_PLAYOFF_MATCHUP_LENGTH_ROUND_CHANGE",
+      "CELEBRATION_SHARE_TEXT",
+      "CELEBRATION_SHARE_GIF",
+      "CELEBRATION_SHARE_USER_TEXT",
+      "AUTOMATED_CHAT_MATCHUP_RECAP",
+      "TRANSACTION_FAILED_TRADE_RESERVED",
+      "SHARE_IMAGE",
+      "TRANSACTION_TRADE_ACCEPT_ACQUISITION_BUDGET",
+      "TRANSACTION_TRADE_DECLINE_ACQUISITION_BUDGET",
+      "TRANSACTION_TRADE_PROPOSAL_ACQUISITION_BUDGET",
+      "TRANSACTION_TRADE_UPHOLD_ACQUISITION_BUDGET",
+      "TRANSACTION_TRADE_VETO_ACQUISITION_BUDGET",
+      "TRANSACTION_TRADE_VETO_LM_ACQUISITION_BUDGET",
+      "TRANSACTION_TRADE_PROCESSED_ACQUISITION_BUDGET",
+      "SCHEDULE_SETTINGS_CONSOLATION_LADDER_GENERATION_CHANGE",
+      "ROSTER_SETTINGS_ALLOW_HEALTHY_IR_PLAYER",
+      "ROSTER_SETTINGS_DISALLOW_HEALTHY_IR_PLAYER",
+      "AUTOMATED_CHAT_ELIMINATION_MESSAGE",
+      "TRANSACTION_FAILED_PLAYERNOTINPLAYOFFS"
+    ],
+    "moveTypes": [
+      "NONE",
+      "LINEUP",
+      "ADD",
+      "DROP",
+      "TRADE",
+      "DRAFT",
+      "UNDRAFT",
+      "DRAFT_TRADE",
+      "ACQUISITION_BUDGET_TRADE",
+      "FUTURE_DRAFT_TRADE"
+    ],
+    "notificationTypes": [
+      "TEAM_PLAYER_INJURY",
+      "TEAM_PLAYER_AVAILABILITY",
+      "TEAM_PLAYER_STARTBENCH",
+      "TEAM_PLAYER_NEWS",
+      "TEAM_TRADE_OFFER",
+      "TEAM_LINEUP",
+      "DRAFT",
+      "DIRECT_CHAT",
+      "TEAM_DAILY_REPORT",
+      "TEAM_MATCHUP_SCORE",
+      "REDZONE",
+      "KEY_STAT_UPDATE",
+      "ADD_DROP",
+      "WEEKLY_RECAP",
+      "WAIVERS",
+      "KEY_PLAY",
+      "CELEBRATION_SHARE",
+      "SEASON_RECAP",
+      "TEAM_LINEUP_PROGAME_POSTPONED",
+      "ACHIEVEMENT",
+      "TEAM_LIVE_ACTIVITY",
+      "ELIMINATION_MESSAGE_POSTED"
+    ],
+    "periodTypes": [
+      "TOTAL_SEASON",
+      "SCORING_PERIOD",
+      "WEEKLY"
+    ],
+    "playerOwnershipActivityLevels": [
+      "ACTIVE_LAST_DAY",
+      "ACTIVE_LAST_7_DAYS",
+      "ACTIVE_LAST_15_DAYS"
+    ],
+    "playerStatusTypes": [
+      "FREEAGENT",
+      "ONTEAM",
+      "WAIVERS"
+    ],
+    "playoffTierTypes": [
+      "WINNERS_BRACKET",
+      "WINNERS_CONSOLATION_LADDER",
+      "LOSERS_CONSOLATION_LADDER",
+      "NONE"
+    ],
+    "pollTypes": [
+      "VOTE_PER_TEAM",
+      "VOTE_PER_OWNER"
+    ],
+    "rankTypes": [
+      "STANDARD",
+      "PPR",
+      "ROTO",
+      "ELIMINATION",
+      "SUPERFLEX",
+      "PRO_POSTSEASON"
+    ],
+    "recordSeedingRuleTypes": [
+      "UNKNOWN",
+      "H2H_RECORD",
+      "TOTAL_POINTS_SCORED",
+      "INTRA_DIVISION_RECORD",
+      "TOTAL_POINTS_AGAINST",
+      "RAW_STAT"
+    ],
+    "restrictionTypes": [
+      "NONE",
+      "CHAMPION",
+      "INSIDER",
+      "ESPN",
+      "ESPN_PLUS",
+      "GAUNTLET",
+      "PROTEAM",
+      "TEST_LEAGUE",
+      "LOAD_TEST"
+    ],
+    "resultTypes": [
+      "WIN",
+      "LOSS",
+      "TIE",
+      "NONE"
+    ],
+    "rosterInjuryStatusTypes": [
+      "NORMAL",
+      "FUTURE_FROM_IR",
+      "FUTURE_TO_IR"
+    ],
+    "rosterStatusTypes": [
+      "NORMAL",
+      "FUTURE_ADD",
+      "FUTURE_DROP",
+      "TRADE_RESERVED"
+    ],
+    "scoringTypes": [
+      "ROTO",
+      "H2H_POINTS",
+      "H2H_CATEGORY",
+      "H2H_MOST_CATEGORIES",
+      "TOTAL_SEASON_POINTS",
+      "WEEKLY_ALL_PLAY_POINTS",
+      "WEEKLY_ALL_PLAY_CATEGORY"
+    ],
+    "topicTypes": [
+      "NOTE",
+      "POLL",
+      "MSG_BOARD",
+      "CHAT",
+      "EMAIL",
+      "OTHER",
+      "ACTIVITY_TRANSACTIONS",
+      "ACTIVITY_SETTINGS",
+      "ACTIVITY_STATUS",
+      "ACTIVITY_SCHEDULE",
+      "MSG_BOARD_GROUP",
+      "MSG_BOARD_MATCHUP",
+      "REMINDER_ACTIVATE",
+      "REMINDER_SCHEDULE",
+      "CHAT_ALL_MEMBERS",
+      "CHAT_DIRECT_MESSAGE"
+    ],
+    "tradeBlockStatusTypes": [
+      "NORMAL",
+      "ON_THE_BLOCK",
+      "UNTOUCHABLE"
+    ],
+    "transactionStatusTypes": [
+      "FAILED_UNKNOWN",
+      "PENDING",
+      "EXECUTED",
+      "CANCELED",
+      "FAILED_POSITIONLIMIT",
+      "FAILED_TRADELOCK",
+      "FAILED_NOTCLEAREDWAIVERS",
+      "FAILED_ROSTERLOCK",
+      "FAILED_LINEUPLOCK",
+      "FAILED_TRADELIMIT",
+      "FAILED_ACQUISITIONLIMIT",
+      "FAILED_SLOTLIMIT",
+      "FAILED_INELIGIBLESLOT",
+      "FAILED_IRSLOT",
+      "FAILED_ROSTERLIMIT",
+      "FAILED_INVALIDPLAYERSOURCE",
+      "FAILED_TRANSVALIDATIONFAILED",
+      "FAILED_NOPERMISSION",
+      "FAILED_INVALIDROSTER",
+      "FAILED_CANCELTRANSACTION",
+      "FAILED_CANCELACCEPTEDTRADE",
+      "FAILED_UNDROPPABLEPLAYER",
+      "FAILED_BADUNIVERSE",
+      "FAILED_PLAYERALREADYDROPPED",
+      "FAILED_TRADEPLAYERTOIR",
+      "FAILED_DROPRESERVEDPLAYER",
+      "FAILED_MATCHUPACQUISITIONLIMIT",
+      "FAILED_AUCTIONBUDGETEXCEEDED",
+      "FAILED_PLAYERNOTONROSTER",
+      "FAILED_MINIMUMBID",
+      "FAILED_INVALID_FORMAT",
+      "FAILED_TRANSACTIONLOCKED",
+      "FAILED_TRADE_RESERVED",
+      "FAILED_PLAYERNOTINPLAYOFFS"
+    ],
+    "transactionTeamActionTypes": [
+      "INVOLVED",
+      "ACCEPTED",
+      "APPROVED",
+      "VETOED",
+      "PROTESTED"
+    ],
+    "transactionTypes": [
+      "TRADE_DECLINE",
+      "TRADE_PROPOSAL",
+      "TRADE_ACCEPT",
+      "TRADE_UPHOLD",
+      "TRADE_VETO",
+      "WAIVER_ERROR",
+      "TRADE_ERROR",
+      "WAIVER",
+      "ROSTER",
+      "FUTURE_ROSTER",
+      "RETRO_ROSTER",
+      "FREEAGENT",
+      "DRAFT"
+    ],
+    "winnerTypes": [
+      "HOME",
+      "AWAY",
+      "TIE",
+      "UNDECIDED"
+    ]
+  }
+}
